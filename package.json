@@ -1,8 +1,8 @@
 {
-  "name": "wetalk-prototype",
-  "version": "1.0.0",
+  "name": "cloudops-insight",
+  "version": "2.0.0",
   "private": true,
-  "description": "微聊 WeTalk — 带 AI 助手与聊天纪要的轻量即时通讯原型（零依赖）",
+  "description": "云网智助 — 企业即时通讯消息分析与协同办公平台（角色权限检索 · Skill/Tool 智能体 · 决策溯源）",
   "type": "module",
   "engines": {
     "node": ">=22.5.0"
@@ -10,6 +10,7 @@
   "scripts": {
     "start": "node --disable-warning=ExperimentalWarning server/index.mjs",
     "dev": "node --watch --disable-warning=ExperimentalWarning server/index.mjs",
-    "test": "node --disable-warning=ExperimentalWarning --test"
+    "test": "node --disable-warning=ExperimentalWarning --test",
+    "import:data": "python3 scripts/import_excel.py"
   }
 }

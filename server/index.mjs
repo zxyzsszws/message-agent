@@ -33,7 +33,7 @@ const config = {
   host: process.env.HOST || '127.0.0.1',
   dbPath: process.env.DB_PATH
     ? path.resolve(ROOT_DIR, process.env.DB_PATH)
-    : path.join(ROOT_DIR, 'data', 'wetalk.db'),
+    : path.join(ROOT_DIR, 'data', 'cloudops.db'),
   llmBaseUrl: process.env.LLM_BASE_URL || '',
   llmApiKey: process.env.LLM_API_KEY || '',
   llmModel: process.env.LLM_MODEL || '',
@@ -55,9 +55,9 @@ app.server.on('error', (error) => {
 app.server.listen(config.port, config.host, () => {
   const shownHost = config.host === '0.0.0.0' ? 'localhost' : config.host;
   console.log('');
-  console.log('  微聊 WeTalk 已启动');
+  console.log('  云网智助 · 企业即时通讯消息分析与协同办公平台 已启动');
   console.log(`  ➜ 打开浏览器访问： http://${shownHost}:${config.port}`);
-  console.log(`  ➜ AI 模式：${app.agent.enabled ? `在线模型（${app.agent.model}）` : '本地模式（无需 API Key）'}`);
+  console.log(`  ➜ 分析引擎：${app.agent.enabled ? `在线模型（${app.agent.model}）` : '本地智能分析引擎（无需 API Key，配置 LLM_* 可切换在线模型）'}`);
   console.log(`  ➜ 数据文件：${config.dbPath}`);
   console.log('');
 });
