@@ -1,0 +1,58 @@
+- generic [ref=f1e88]:
+  - navigation "主导航" [ref=f1e89]:
+    - generic [ref=f1e331]:
+      - button "消息" [ref=f1e332] [cursor=pointer]
+      - button "通讯录" [ref=f1e336] [cursor=pointer]
+      - button "纪要 2" [ref=f1e340] [cursor=pointer]:
+        - generic [ref=f1e343]: 纪要
+        - generic [ref=f1e344]: "2"
+    - button "林" [ref=f1e346] [cursor=pointer]:
+      - generic "林知夏" [ref=f1e347]: 林
+  - complementary "会话列表" [ref=f1e107]:
+    - generic [ref=f1e108]:
+      - searchbox "搜索会话" [ref=f1e110]
+      - button "发起群聊" [ref=f1e111] [cursor=pointer]
+    - generic [ref=f1e114]:
+      - button "AI 助手 17:20 产品研发小组 · 聊天纪要 来源：产品研发小组 · 范围：最近 50 条 · 消息数：21 · 时间：2026-12-20 17:08 2026-12-22 16:46 参与人：林知夏、陈一鸣、苏小满…" [ref=f1e348] [cursor=pointer]:
+        - generic "AI 助手" [ref=f1e349]
+        - generic [ref=f1e352]:
+          - generic [ref=f1e353]:
+            - generic [ref=f1e354]: AI 助手
+            - generic [ref=f1e358]: 17:20
+          - generic [ref=f1e359]: 产品研发小组 · 聊天纪要 来源：产品研发小组 · 范围：最近 50 条 · 消息数：21 · 时间：2026-12-20 17:08 2026-12-22 16:46 参与人：林知夏、陈一鸣、苏小满…
+      - 'button "林 陈 苏 演示测试群 17:25 陈一鸣: 看到了，收到！" [ref=f1e362] [cursor=pointer]':
+        - generic "演示测试群" [ref=f1e363]:
+          - generic [ref=f1e364]: 林
+          - generic [ref=f1e365]: 陈
+          - generic [ref=f1e366]: 苏
+        - generic [ref=f1e370]:
+          - generic [ref=f1e371]:
+            - generic [ref=f1e372]: 演示测试群
+            - generic [ref=f1e374]: 17:25
+          - generic [ref=f1e375]: "陈一鸣: 看到了，收到！"
+      - 'button "林 陈 苏 周 产品研发小组 16:46 陈一鸣: 收到，我先把本地模式跑通，在线大模型接口后面再定。" [ref=f1e377] [cursor=pointer]':
+        - generic "产品研发小组" [ref=f1e378]:
+          - generic [ref=f1e379]: 林
+          - generic [ref=f1e380]: 陈
+          - generic [ref=f1e381]: 苏
+          - generic [ref=f1e382]: 周
+        - generic [ref=f1e383]:
+          - generic [ref=f1e384]:
+            - generic [ref=f1e385]: 产品研发小组
+            - generic [ref=f1e387]: 16:46
+          - generic [ref=f1e388]: "陈一鸣: 收到，我先把本地模式跑通，在线大模型接口后面再定。"
+      - button "陈 陈一鸣 12:14 好，做完直接在群里说一声。" [ref=f1e390] [cursor=pointer]:
+        - generic "陈一鸣" [ref=f1e391]: 陈
+        - generic [ref=f1e392]:
+          - generic [ref=f1e393]:
+            - generic [ref=f1e394]: 陈一鸣
+            - generic [ref=f1e396]: 12:14
+          - generic [ref=f1e397]: 好，做完直接在群里说一声。
+      - button "苏 苏小满 10:02 可以，就按这个来。" [ref=f1e399] [cursor=pointer]:
+        - generic "苏小满" [ref=f1e400]: 苏
+        - generic [ref=f1e401]:
+          - generic [ref=f1e402]:
+            - generic [ref=f1e403]: 苏小满
+            - generic [ref=f1e405]: 10:02
+          - generic [ref=f1e406]: 可以，就按这个来。
+    - generic [ref=f1e175]: 本地模式 · 数据保存在本机 SQLite

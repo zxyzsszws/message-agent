@@ -1,0 +1,97 @@
+- generic [ref=e109]:
+  - navigation "主导航" [ref=e110]:
+    - button "微聊首页" [ref=e870] [cursor=pointer]
+    - generic [ref=e873]:
+      - button "消息" [ref=e874] [cursor=pointer]
+      - button "通讯录" [ref=e878] [cursor=pointer]
+      - button "纪要 2" [ref=e882] [cursor=pointer]:
+        - generic [ref=e885]: 纪要
+        - generic [ref=e886]: "2"
+    - button "林" [ref=e888] [cursor=pointer]:
+      - generic "林知夏" [ref=e889]: 林
+  - complementary "会话列表" [ref=e130]:
+    - generic [ref=e131]:
+      - searchbox "搜索会话" [ref=e133]
+      - button "发起群聊" [ref=e134] [cursor=pointer]
+    - generic [ref=e137]:
+      - button "AI 助手 17:20 产品研发小组 · 聊天纪要 来源：产品研发小组 · 范围：最近 50 条 · 消息数：21 · 时间：2026-12-20 17:08 2026-12-22 16:46 参与人：林知夏、陈一鸣、苏小满…" [ref=e890] [cursor=pointer]:
+        - generic "AI 助手" [ref=e891]
+        - generic [ref=e894]:
+          - generic [ref=e895]:
+            - generic [ref=e896]: AI 助手
+            - generic [ref=e900]: 17:20
+          - generic [ref=e901]: 产品研发小组 · 聊天纪要 来源：产品研发小组 · 范围：最近 50 条 · 消息数：21 · 时间：2026-12-20 17:08 2026-12-22 16:46 参与人：林知夏、陈一鸣、苏小满…
+      - 'button "林 陈 苏 周 产品研发小组 16:46 陈一鸣: 收到，我先把本地模式跑通，在线大模型接口后面再定。" [ref=e904] [cursor=pointer]':
+        - generic "产品研发小组" [ref=e905]:
+          - generic [ref=e906]: 林
+          - generic [ref=e907]: 陈
+          - generic [ref=e908]: 苏
+          - generic [ref=e909]: 周
+        - generic [ref=e910]:
+          - generic [ref=e911]:
+            - generic [ref=e912]: 产品研发小组
+            - generic [ref=e914]: 16:46
+          - generic [ref=e915]: "陈一鸣: 收到，我先把本地模式跑通，在线大模型接口后面再定。"
+      - button "陈 陈一鸣 12:14 好，做完直接在群里说一声。" [ref=e917] [cursor=pointer]:
+        - generic "陈一鸣" [ref=e918]: 陈
+        - generic [ref=e919]:
+          - generic [ref=e920]:
+            - generic [ref=e921]: 陈一鸣
+            - generic [ref=e923]: 12:14
+          - generic [ref=e924]: 好，做完直接在群里说一声。
+      - button "苏 苏小满 10:02 可以，就按这个来。" [ref=e926] [cursor=pointer]:
+        - generic "苏小满" [ref=e927]: 苏
+        - generic [ref=e928]:
+          - generic [ref=e929]:
+            - generic [ref=e930]: 苏小满
+            - generic [ref=e932]: 10:02
+          - generic [ref=e933]: 可以，就按这个来。
+    - generic [ref=e183]: 本地模式 · 数据保存在本机 SQLite
+  - main [ref=e186]:
+    - generic [ref=e935]:
+      - generic [ref=e937]:
+        - heading "AI 纪要" [level=2] [ref=e938]
+        - paragraph [ref=e939]: 由小微整理的聊天记录，随时回看、导出或继续追问。
+      - generic [ref=e940]:
+        - generic [ref=e941]: 共 2 份纪要 · 按生成时间倒序
+        - generic [ref=e944]:
+          - button "林 陈 苏 周 产品研发小组 最近 50 条 · 21 条消息 · 今天 17:21 本地模式 产品研发小组 · 聊天纪要 本次「产品研发小组」的聊天发生在 12月20日 至 12月22日，共有 4 位成员参与、21 条消息。讨论主要围绕「技术方案 · 原型范围」、「规则确认 · 聊天记录整理」、「收尾与待定事项」展开，共整理出 4 项结论、7 项待办、1 个待确认问题。 结论 4 待办 7 待确认 1 本地模式整理 查看纪要" [ref=e945] [cursor=pointer]:
+            - generic [ref=e946]:
+              - generic "产品研发小组" [ref=e947]:
+                - generic [ref=e948]: 林
+                - generic [ref=e949]: 陈
+                - generic [ref=e950]: 苏
+                - generic [ref=e951]: 周
+              - generic [ref=e952]:
+                - strong [ref=e953]: 产品研发小组
+                - generic [ref=e954]: 最近 50 条 · 21 条消息 · 今天 17:21
+              - generic [ref=e955]: 本地模式
+            - heading "产品研发小组 · 聊天纪要" [level=3] [ref=e958]
+            - paragraph [ref=e959]: 本次「产品研发小组」的聊天发生在 12月20日 至 12月22日，共有 4 位成员参与、21 条消息。讨论主要围绕「技术方案 · 原型范围」、「规则确认 · 聊天记录整理」、「收尾与待定事项」展开，共整理出 4 项结论、7 项待办、1 个待确认问题。
+            - generic [ref=e960]:
+              - generic [ref=e961]: 结论 4
+              - generic [ref=e964]: 待办 7
+              - generic [ref=e967]: 待确认 1
+            - generic [ref=e970]:
+              - generic [ref=e971]: 本地模式整理
+              - generic [ref=e974]: 查看纪要
+          - button "林 陈 苏 周 产品研发小组 最近 50 条 · 21 条消息 · 今天 17:20 本地模式 产品研发小组 · 聊天纪要 本次「产品研发小组」的聊天发生在 12月20日 至 12月22日，共有 4 位成员参与、21 条消息。讨论主要围绕「技术方案 · 原型范围」、「规则确认 · 聊天记录整理」、「收尾与待定事项」展开，共整理出 4 项结论、7 项待办、1 个待确认问题。 结论 4 待办 7 待确认 1 本地模式整理 查看纪要" [ref=e977] [cursor=pointer]:
+            - generic [ref=e978]:
+              - generic "产品研发小组" [ref=e979]:
+                - generic [ref=e980]: 林
+                - generic [ref=e981]: 陈
+                - generic [ref=e982]: 苏
+                - generic [ref=e983]: 周
+              - generic [ref=e984]:
+                - strong [ref=e985]: 产品研发小组
+                - generic [ref=e986]: 最近 50 条 · 21 条消息 · 今天 17:20
+              - generic [ref=e987]: 本地模式
+            - heading "产品研发小组 · 聊天纪要" [level=3] [ref=e990]
+            - paragraph [ref=e991]: 本次「产品研发小组」的聊天发生在 12月20日 至 12月22日，共有 4 位成员参与、21 条消息。讨论主要围绕「技术方案 · 原型范围」、「规则确认 · 聊天记录整理」、「收尾与待定事项」展开，共整理出 4 项结论、7 项待办、1 个待确认问题。
+            - generic [ref=e992]:
+              - generic [ref=e993]: 结论 4
+              - generic [ref=e996]: 待办 7
+              - generic [ref=e999]: 待确认 1
+            - generic [ref=e1002]:
+              - generic [ref=e1003]: 本地模式整理
+              - generic [ref=e1006]: 查看纪要

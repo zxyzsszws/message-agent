@@ -1,0 +1,58 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - text: 微聊
+      - generic [ref=e9]: WeTalk
+    - generic [ref=e10]:
+      - generic [ref=e11]: 轻量社交 · AI 原生
+      - heading [level=1] [ref=e13]:
+        - text: 把聊天，变成
+        - emphasis [ref=e14]: 可执行的纪要。
+      - paragraph [ref=e15]: 一个开箱即用的即时通讯原型：私聊、群聊、AI 助手，还能把散落的聊天记录整理成结论、待办和待确认问题。
+      - generic [ref=e16]:
+        - generic [ref=e17]: 实时私聊与群聊
+        - generic [ref=e21]: 群内 @AI 助手
+        - generic [ref=e25]: 一键整理聊天记录
+        - generic [ref=e29]: 纪要归档与 Markdown 导出
+  - generic [ref=e34]:
+    - generic [ref=e35]:
+      - heading "开始体验" [level=2] [ref=e36]
+      - paragraph [ref=e37]: 选择一个演示账号一键进入，或登录 / 注册一个新账号。
+    - tablist "登录方式" [ref=e38]:
+      - tab "一键体验" [selected] [ref=e39] [cursor=pointer]
+      - tab "登录" [ref=e40] [cursor=pointer]
+      - tab "注册" [ref=e41] [cursor=pointer]
+    - generic [ref=e42]:
+      - button "林 林知夏 产品经理 · 负责原型范围与排期 进入" [ref=e43] [cursor=pointer]:
+        - generic "林知夏" [ref=e44]: 林
+        - generic [ref=e45]:
+          - strong [ref=e46]: 林知夏
+          - generic [ref=e47]: 产品经理 · 负责原型范围与排期
+        - generic [ref=e48]: 进入
+      - button "陈 陈一鸣 全栈开发 · 负责消息与后端 进入" [ref=e51] [cursor=pointer]:
+        - generic "陈一鸣" [ref=e52]: 陈
+        - generic [ref=e53]:
+          - strong [ref=e54]: 陈一鸣
+          - generic [ref=e55]: 全栈开发 · 负责消息与后端
+        - generic [ref=e56]: 进入
+      - button "苏 苏小满 视觉设计 · 负责界面与纪要 进入" [ref=e59] [cursor=pointer]:
+        - generic "苏小满" [ref=e60]: 苏
+        - generic [ref=e61]:
+          - strong [ref=e62]: 苏小满
+          - generic [ref=e63]: 视觉设计 · 负责界面与纪要
+        - generic [ref=e64]: 进入
+      - button "周 周予安 运营策划 · 负责演示与脚本 进入" [ref=e67] [cursor=pointer]:
+        - generic "周予安" [ref=e68]: 周
+        - generic [ref=e69]:
+          - strong [ref=e70]: 周予安
+          - generic [ref=e71]: 运营策划 · 负责演示与脚本
+        - generic [ref=e72]: 进入
+      - button "王 王可欣 体验官 · 新加入的聊天达人 进入" [ref=e75] [cursor=pointer]:
+        - generic "王可欣" [ref=e76]: 王
+        - generic [ref=e77]:
+          - strong [ref=e78]: 王可欣
+          - generic [ref=e79]: 体验官 · 新加入的聊天达人
+        - generic [ref=e80]: 进入
+    - paragraph [ref=e83]:
+      - generic [ref=e86]: 任选一个演示账号一键进入。想体验互发消息？用无痕窗口再进入另一个账号即可（演示账号密码统一为 123456）。
+    - paragraph [ref=e87]: 微聊 WeTalk · 即时通讯与 AI 纪要原型

@@ -1,0 +1,83 @@
+- generic [ref=e1]:
+  - generic [ref=e109]:
+    - navigation "主导航" [ref=e110]:
+      - button "微聊首页" [ref=e1468] [cursor=pointer]
+      - generic [ref=e1471]:
+        - button "消息" [ref=e1472] [cursor=pointer]
+        - button "通讯录" [ref=e1476] [cursor=pointer]
+        - button "纪要 2" [ref=e1480] [cursor=pointer]:
+          - generic [ref=e1483]: 纪要
+          - generic [ref=e1484]: "2"
+      - button "林" [ref=e1486] [cursor=pointer]:
+        - generic "林知夏" [ref=e1487]: 林
+    - complementary "会话列表" [ref=e130]:
+      - generic [ref=e131]:
+        - searchbox "搜索会话" [ref=e133]
+        - button "发起群聊" [ref=e134] [cursor=pointer]
+      - generic [ref=e137]:
+        - button "AI 助手 17:20 产品研发小组 · 聊天纪要 来源：产品研发小组 · 范围：最近 50 条 · 消息数：21 · 时间：2026-12-20 17:08 2026-12-22 16:46 参与人：林知夏、陈一鸣、苏小满…" [ref=e1488] [cursor=pointer]:
+          - generic "AI 助手" [ref=e1489]
+          - generic [ref=e1492]:
+            - generic [ref=e1493]:
+              - generic [ref=e1494]: AI 助手
+              - generic [ref=e1498]: 17:20
+            - generic [ref=e1499]: 产品研发小组 · 聊天纪要 来源：产品研发小组 · 范围：最近 50 条 · 消息数：21 · 时间：2026-12-20 17:08 2026-12-22 16:46 参与人：林知夏、陈一鸣、苏小满…
+        - button "林 陈 演示测试群 17:23 还没有消息，发一句打个招呼吧" [ref=e1502] [cursor=pointer]:
+          - generic "演示测试群" [ref=e1503]:
+            - generic [ref=e1504]: 林
+            - generic [ref=e1505]: 陈
+          - generic [ref=e1509]:
+            - generic [ref=e1510]:
+              - generic [ref=e1511]: 演示测试群
+              - generic [ref=e1513]: 17:23
+            - generic [ref=e1514]: 还没有消息，发一句打个招呼吧
+        - 'button "林 陈 苏 周 产品研发小组 16:46 陈一鸣: 收到，我先把本地模式跑通，在线大模型接口后面再定。" [ref=e1516] [cursor=pointer]':
+          - generic "产品研发小组" [ref=e1517]:
+            - generic [ref=e1518]: 林
+            - generic [ref=e1519]: 陈
+            - generic [ref=e1520]: 苏
+            - generic [ref=e1521]: 周
+          - generic [ref=e1522]:
+            - generic [ref=e1523]:
+              - generic [ref=e1524]: 产品研发小组
+              - generic [ref=e1526]: 16:46
+            - generic [ref=e1527]: "陈一鸣: 收到，我先把本地模式跑通，在线大模型接口后面再定。"
+        - button "陈 陈一鸣 12:14 好，做完直接在群里说一声。" [ref=e1529] [cursor=pointer]:
+          - generic "陈一鸣" [ref=e1530]: 陈
+          - generic [ref=e1531]:
+            - generic [ref=e1532]:
+              - generic [ref=e1533]: 陈一鸣
+              - generic [ref=e1535]: 12:14
+            - generic [ref=e1536]: 好，做完直接在群里说一声。
+        - button "苏 苏小满 10:02 可以，就按这个来。" [ref=e1538] [cursor=pointer]:
+          - generic "苏小满" [ref=e1539]: 苏
+          - generic [ref=e1540]:
+            - generic [ref=e1541]:
+              - generic [ref=e1542]: 苏小满
+              - generic [ref=e1544]: 10:02
+            - generic [ref=e1545]: 可以，就按这个来。
+      - generic [ref=e183]: 本地模式 · 数据保存在本机 SQLite
+    - main [ref=e186]:
+      - generic [ref=e1547]:
+        - generic [ref=e1548]:
+          - generic [ref=e1549]:
+            - generic [ref=e1550]: 演示测试群
+            - generic [ref=e1552]: 群聊 · 3 人 · 已接入 AI 助手
+          - generic [ref=e1555]:
+            - button "整理记录" [ref=e1556] [cursor=pointer]
+            - button "群聊信息" [ref=e1560] [cursor=pointer]
+        - generic [ref=e1565]:
+          - generic "演示测试群" [ref=e1566]:
+            - generic [ref=e1567]: 林
+            - generic [ref=e1568]: 陈
+          - heading "和「演示测试群」打个招呼" [level=3] [ref=e1572]
+          - paragraph [ref=e1573]: 发条消息开始群聊吧。@AI助手 可以让小微回复，或帮你整理聊天记录。
+        - generic [ref=e1575]:
+          - generic [ref=e1576]:
+            - button "插入表情" [ref=e1577] [cursor=pointer]
+            - generic [ref=e1580]: 输入 @AI助手 可召唤小微 · Enter 发送
+          - generic [ref=e1581]:
+            - textbox "输入消息" [active] [ref=e1582]:
+              - /placeholder: 输入消息，@AI助手 可召唤小微…
+            - button "发送" [disabled] [ref=e1583]
+  - generic: 群聊「演示测试群」已创建

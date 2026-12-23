@@ -1,0 +1,56 @@
+- generic [ref=f1e88]:
+  - navigation "主导航" [ref=f1e89]:
+    - generic [ref=f1e408]:
+      - button "消息" [ref=f1e409] [cursor=pointer]
+      - button "通讯录" [ref=f1e413] [cursor=pointer]
+      - button "纪要 2" [ref=f1e417] [cursor=pointer]:
+        - generic [ref=f1e420]: 纪要
+        - generic [ref=f1e421]: "2"
+    - button "林" [ref=f1e423] [cursor=pointer]:
+      - generic "林知夏" [ref=f1e424]: 林
+  - main [ref=f1e195]:
+    - generic [ref=f1e425]:
+      - generic [ref=f1e427]:
+        - heading "AI 纪要" [level=2] [ref=f1e428]
+        - paragraph [ref=f1e429]: 由小微整理的聊天记录，随时回看、导出或继续追问。
+      - generic [ref=f1e430]:
+        - generic [ref=f1e431]: 共 2 份纪要 · 按生成时间倒序
+        - generic [ref=f1e434]:
+          - button "林 陈 苏 周 产品研发小组 最近 50 条 · 21 条 · 今天 17:21 产品研发小组 · 聊天纪要 本次「产品研发小组」的聊天发生在 12月20日 至 12月22日，共有 4 位成员参与、21 条消息。讨论主要围绕「技术方案 · 原型范围」、「规则确认 · 聊天记录整理」、「收尾与待定事项」展开，共整理出 4 项结论、7 项待办、1 个待确认问题。 结论 4 待办 7 待确认 1 本地模式整理 查看纪要" [ref=f1e435] [cursor=pointer]:
+            - generic [ref=f1e436]:
+              - generic "产品研发小组" [ref=f1e437]:
+                - generic [ref=f1e438]: 林
+                - generic [ref=f1e439]: 陈
+                - generic [ref=f1e440]: 苏
+                - generic [ref=f1e441]: 周
+              - generic [ref=f1e442]:
+                - strong [ref=f1e443]: 产品研发小组
+                - generic [ref=f1e444]: 最近 50 条 · 21 条 · 今天 17:21
+            - heading "产品研发小组 · 聊天纪要" [level=3] [ref=f1e445]
+            - paragraph [ref=f1e446]: 本次「产品研发小组」的聊天发生在 12月20日 至 12月22日，共有 4 位成员参与、21 条消息。讨论主要围绕「技术方案 · 原型范围」、「规则确认 · 聊天记录整理」、「收尾与待定事项」展开，共整理出 4 项结论、7 项待办、1 个待确认问题。
+            - generic [ref=f1e447]:
+              - generic [ref=f1e448]: 结论 4
+              - generic [ref=f1e451]: 待办 7
+              - generic [ref=f1e454]: 待确认 1
+            - generic [ref=f1e457]:
+              - generic [ref=f1e458]: 本地模式整理
+              - generic [ref=f1e461]: 查看纪要
+          - button "林 陈 苏 周 产品研发小组 最近 50 条 · 21 条 · 今天 17:20 产品研发小组 · 聊天纪要 本次「产品研发小组」的聊天发生在 12月20日 至 12月22日，共有 4 位成员参与、21 条消息。讨论主要围绕「技术方案 · 原型范围」、「规则确认 · 聊天记录整理」、「收尾与待定事项」展开，共整理出 4 项结论、7 项待办、1 个待确认问题。 结论 4 待办 7 待确认 1 本地模式整理 查看纪要" [ref=f1e464] [cursor=pointer]:
+            - generic [ref=f1e465]:
+              - generic "产品研发小组" [ref=f1e466]:
+                - generic [ref=f1e467]: 林
+                - generic [ref=f1e468]: 陈
+                - generic [ref=f1e469]: 苏
+                - generic [ref=f1e470]: 周
+              - generic [ref=f1e471]:
+                - strong [ref=f1e472]: 产品研发小组
+                - generic [ref=f1e473]: 最近 50 条 · 21 条 · 今天 17:20
+            - heading "产品研发小组 · 聊天纪要" [level=3] [ref=f1e474]
+            - paragraph [ref=f1e475]: 本次「产品研发小组」的聊天发生在 12月20日 至 12月22日，共有 4 位成员参与、21 条消息。讨论主要围绕「技术方案 · 原型范围」、「规则确认 · 聊天记录整理」、「收尾与待定事项」展开，共整理出 4 项结论、7 项待办、1 个待确认问题。
+            - generic [ref=f1e476]:
+              - generic [ref=f1e477]: 结论 4
+              - generic [ref=f1e480]: 待办 7
+              - generic [ref=f1e483]: 待确认 1
+            - generic [ref=f1e486]:
+              - generic [ref=f1e487]: 本地模式整理
+              - generic [ref=f1e490]: 查看纪要

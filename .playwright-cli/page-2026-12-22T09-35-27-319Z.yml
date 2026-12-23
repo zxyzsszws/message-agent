@@ -1,0 +1,74 @@
+- generic [ref=e182]:
+  - navigation "主导航" [ref=e183]:
+    - button "微聊首页" [ref=e401] [cursor=pointer]
+    - generic [ref=e404]:
+      - button "消息" [ref=e405] [cursor=pointer]
+      - button "通讯录" [ref=e409] [cursor=pointer]
+      - button "纪要" [ref=e413] [cursor=pointer]
+    - button "小" [ref=e418] [cursor=pointer]:
+      - generic "小新" [ref=e419]: 小
+  - complementary "会话列表" [ref=e203]:
+    - generic [ref=e204]:
+      - searchbox "搜索会话" [ref=e206]
+      - button "发起群聊" [ref=e207] [cursor=pointer]
+    - generic [ref=e210]:
+      - button "AI 助手 17:34 嗨，我是小微 👋 我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」" [ref=e420] [cursor=pointer]:
+        - generic "AI 助手" [ref=e421]
+        - generic [ref=e424]:
+          - generic [ref=e425]:
+            - generic [ref=e426]: AI 助手
+            - generic [ref=e430]: 17:34
+          - generic [ref=e431]: 嗨，我是小微 👋 我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」
+      - button "王 王可欣 17:34 还没有消息，发一句打个招呼吧" [ref=e434] [cursor=pointer]:
+        - generic "王可欣" [ref=e435]: 王
+        - generic [ref=e436]:
+          - generic [ref=e437]:
+            - generic [ref=e438]: 王可欣
+            - generic [ref=e440]: 17:34
+          - generic [ref=e441]: 还没有消息，发一句打个招呼吧
+    - generic [ref=e224]: 本地模式 · 数据保存在本机 SQLite
+  - main [ref=e227]:
+    - generic [ref=e443]:
+      - generic [ref=e444]:
+        - generic [ref=e445]:
+          - generic [ref=e446]: 王可欣
+          - generic [ref=e448]: 离线 · @wangkexin
+        - button "整理记录" [ref=e451] [cursor=pointer]
+      - generic [ref=e457]:
+        - generic "王可欣" [ref=e458]: 王
+        - heading "和「王可欣」打个招呼" [level=3] [ref=e459]
+        - paragraph [ref=e460]: 还没有消息，发一句打个招呼吧。
+      - generic [ref=e462]:
+        - generic [ref=e463]:
+          - button "插入表情" [ref=e464] [cursor=pointer]
+          - generic [ref=e467]: Enter 发送 · Shift+Enter 换行
+        - generic [ref=e468]:
+          - textbox "输入消息" [active] [ref=e469]:
+            - /placeholder: 输入消息…
+            - text: 可欣你好，周六有空一起喝咖啡吗？🥹
+          - button "发送" [ref=e470] [cursor=pointer]
+        - generic [ref=e473]:
+          - button "表情 😀" [ref=e474] [cursor=pointer]: 😀
+          - button "表情 😄" [ref=e475] [cursor=pointer]: 😄
+          - button "表情 😁" [ref=e476] [cursor=pointer]: 😁
+          - button "表情 🥹" [ref=e477] [cursor=pointer]: 🥹
+          - button "表情 😊" [ref=e478] [cursor=pointer]: 😊
+          - button "表情 😉" [ref=e479] [cursor=pointer]: 😉
+          - button "表情 😎" [ref=e480] [cursor=pointer]: 😎
+          - button "表情 🤔" [ref=e481] [cursor=pointer]: 🤔
+          - button "表情 😅" [ref=e482] [cursor=pointer]: 😅
+          - button "表情 😂" [ref=e483] [cursor=pointer]: 😂
+          - button "表情 🥳" [ref=e484] [cursor=pointer]: 🥳
+          - button "表情 😴" [ref=e485] [cursor=pointer]: 😴
+          - button "表情 👍" [ref=e486] [cursor=pointer]: 👍
+          - button "表情 👏" [ref=e487] [cursor=pointer]: 👏
+          - button "表情 🙏" [ref=e488] [cursor=pointer]: 🙏
+          - button "表情 💪" [ref=e489] [cursor=pointer]: 💪
+          - button "表情 🎉" [ref=e490] [cursor=pointer]: 🎉
+          - button "表情 ❤️" [ref=e491] [cursor=pointer]: ❤️
+          - button "表情 🔥" [ref=e492] [cursor=pointer]: 🔥
+          - button "表情 ✨" [ref=e493] [cursor=pointer]: ✨
+          - button "表情 ✅" [ref=e494] [cursor=pointer]: ✅
+          - button "表情 🚀" [ref=e495] [cursor=pointer]: 🚀
+          - button "表情 ☕" [ref=e496] [cursor=pointer]: ☕
+          - button "表情 🍜" [ref=e497] [cursor=pointer]: 🍜

@@ -1,0 +1,60 @@
+- generic [ref=e109]:
+  - generic [ref=e110]:
+    - generic [ref=e111]:
+      - text: 微聊
+      - generic [ref=e115]: WeTalk
+    - generic [ref=e116]:
+      - generic [ref=e117]: 轻量社交 · AI 原生
+      - heading [level=1] [ref=e119]:
+        - text: 把聊天，变成
+        - emphasis [ref=e120]: 可执行的纪要。
+      - paragraph [ref=e121]: 一个开箱即用的即时通讯原型：私聊、群聊、AI 助手，还能把散落的聊天记录整理成结论、待办和待确认问题。
+      - generic [ref=e122]:
+        - generic [ref=e123]: 实时私聊与群聊
+        - generic [ref=e127]: 群内 @AI 助手
+        - generic [ref=e131]: 一键整理聊天记录
+        - generic [ref=e135]: 纪要归档与 Markdown 导出
+    - generic [aria-hidden] [ref=e139]:
+      - generic [ref=e140]:
+        - generic [ref=e141]: 林
+        - generic [ref=e142]:
+          - generic [ref=e143]: 林知夏 · 产品研发小组
+          - paragraph [ref=e144]: 截止时间确认一下：周四晚上封版，周五上午 10 点内部演示。
+      - generic [ref=e145]:
+        - generic [ref=e146]:
+          - text: AI 纪要
+          - generic [ref=e149]: 刚刚生成
+        - list [ref=e150]:
+          - listitem [ref=e151]: 结论：群头像自动生成，整理范围用户可选
+          - listitem [ref=e152]: 待办：陈一鸣 · 周四 18:00 前发出演示版
+          - listitem [ref=e153]: 待确认：在线大模型接口默认接哪家
+    - generic [ref=e154]:
+      - generic [ref=e155]: Prototype v1.0
+      - generic [ref=e156]: ·
+      - generic [ref=e157]: Node.js + SQLite
+      - generic [ref=e158]: ·
+      - generic [ref=e159]: 数据保存在本机
+  - generic [ref=e161]:
+    - generic [ref=e162]:
+      - heading "开始体验" [level=2] [ref=e163]
+      - paragraph [ref=e164]: 选择一个演示账号一键进入，或登录 / 注册一个新账号。
+    - tablist "登录方式" [ref=e165]:
+      - tab "一键体验" [ref=e166] [cursor=pointer]
+      - tab "登录" [ref=e167] [cursor=pointer]
+      - tab "注册" [selected] [ref=e168] [cursor=pointer]
+    - generic [ref=e169]:
+      - generic [ref=e170]:
+        - generic [ref=e171]: 昵称
+        - textbox "昵称" [ref=e172]:
+          - /placeholder: 大家怎么称呼你？
+      - generic [ref=e173]:
+        - generic [ref=e174]: 账号
+        - textbox "账号" [ref=e175]:
+          - /placeholder: 3–20 位字母、数字或下划线
+      - generic [ref=e176]:
+        - generic [ref=e177]: 密码
+        - textbox "密码" [ref=e178]:
+          - /placeholder: 至少 6 位
+      - button "注册并进入微聊" [ref=e179] [cursor=pointer]
+      - paragraph [ref=e180]: 注册后会自带一位 AI 助手，并自动加入同事通讯录
+    - paragraph [ref=e181]: 微聊 WeTalk · 即时通讯与 AI 纪要原型

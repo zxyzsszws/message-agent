@@ -1,0 +1,111 @@
+- generic [ref=e109]:
+  - navigation "主导航" [ref=e110]:
+    - button "微聊首页" [ref=e1197] [cursor=pointer]
+    - generic [ref=e1200]:
+      - button "消息" [ref=e1201] [cursor=pointer]
+      - button "通讯录" [ref=e1205] [cursor=pointer]
+      - button "纪要 2" [ref=e1209] [cursor=pointer]:
+        - generic [ref=e1212]: 纪要
+        - generic [ref=e1213]: "2"
+    - button "林" [ref=e1215] [cursor=pointer]:
+      - generic "林知夏" [ref=e1216]: 林
+  - complementary "会话列表" [ref=e130]:
+    - generic [ref=e131]:
+      - searchbox "搜索会话" [ref=e133]
+      - button "发起群聊" [ref=e134] [cursor=pointer]
+    - generic [ref=e137]:
+      - button "AI 助手 17:20 产品研发小组 · 聊天纪要 来源：产品研发小组 · 范围：最近 50 条 · 消息数：21 · 时间：2026-12-20 17:08 2026-12-22 16:46 参与人：林知夏、陈一鸣、苏小满…" [ref=e1217] [cursor=pointer]:
+        - generic "AI 助手" [ref=e1218]
+        - generic [ref=e1221]:
+          - generic [ref=e1222]:
+            - generic [ref=e1223]: AI 助手
+            - generic [ref=e1227]: 17:20
+          - generic [ref=e1228]: 产品研发小组 · 聊天纪要 来源：产品研发小组 · 范围：最近 50 条 · 消息数：21 · 时间：2026-12-20 17:08 2026-12-22 16:46 参与人：林知夏、陈一鸣、苏小满…
+      - 'button "林 陈 苏 周 产品研发小组 16:46 陈一鸣: 收到，我先把本地模式跑通，在线大模型接口后面再定。" [ref=e1231] [cursor=pointer]':
+        - generic "产品研发小组" [ref=e1232]:
+          - generic [ref=e1233]: 林
+          - generic [ref=e1234]: 陈
+          - generic [ref=e1235]: 苏
+          - generic [ref=e1236]: 周
+        - generic [ref=e1237]:
+          - generic [ref=e1238]:
+            - generic [ref=e1239]: 产品研发小组
+            - generic [ref=e1241]: 16:46
+          - generic [ref=e1242]: "陈一鸣: 收到，我先把本地模式跑通，在线大模型接口后面再定。"
+      - button "陈 陈一鸣 12:14 好，做完直接在群里说一声。" [ref=e1244] [cursor=pointer]:
+        - generic "陈一鸣" [ref=e1245]: 陈
+        - generic [ref=e1246]:
+          - generic [ref=e1247]:
+            - generic [ref=e1248]: 陈一鸣
+            - generic [ref=e1250]: 12:14
+          - generic [ref=e1251]: 好，做完直接在群里说一声。
+      - button "苏 苏小满 10:02 可以，就按这个来。" [ref=e1253] [cursor=pointer]:
+        - generic "苏小满" [ref=e1254]: 苏
+        - generic [ref=e1255]:
+          - generic [ref=e1256]:
+            - generic [ref=e1257]: 苏小满
+            - generic [ref=e1259]: 10:02
+          - generic [ref=e1260]: 可以，就按这个来。
+    - generic [ref=e183]: 本地模式 · 数据保存在本机 SQLite
+  - main [ref=e186]:
+    - generic [ref=e1262]:
+      - generic [ref=e1263]:
+        - generic [ref=e1264]:
+          - heading "通讯录" [level=2] [ref=e1265]
+          - paragraph [ref=e1266]: 找到同事，开始一段私聊；或者拉上 AI 助手一起群聊。
+        - button "发起群聊" [ref=e1267] [cursor=pointer]
+      - generic [ref=e1270]:
+        - generic [ref=e1271]: AI 助手
+        - generic [ref=e1272]:
+          - generic "AI 助手" [ref=e1273]
+          - generic [ref=e1276]:
+            - heading [level=3] [ref=e1277]:
+              - text: AI 助手 小微
+              - generic [ref=e1278]: 本地模式
+            - paragraph [ref=e1281]: 你的聊天助理 · 能聊天，也能整理纪要。试试让它「整理产品研发小组的聊天记录」，或直接聊两句。
+          - button "发消息" [ref=e1282] [cursor=pointer]
+        - generic [ref=e1285]:
+          - text: 同事与好友
+          - generic [ref=e1286]: 5 位 · 1 人在线
+        - generic [ref=e1287]:
+          - generic [ref=e1288]:
+            - generic [ref=e1289]:
+              - generic "林知夏" [ref=e1290]: 林
+              - generic "在线" [ref=e1291]
+            - generic [ref=e1292]:
+              - strong [ref=e1293]:
+                - text: 林知夏
+                - generic [ref=e1294]: （我）
+              - generic [ref=e1295]: "@linzhixia · 产品经理 · 负责原型范围与排期"
+          - generic [ref=e1296]:
+            - generic [ref=e1297]:
+              - generic "陈一鸣" [ref=e1298]: 陈
+              - generic "离线" [ref=e1299]
+            - generic [ref=e1300]:
+              - strong [ref=e1301]: 陈一鸣
+              - generic [ref=e1302]: "@chenyiming · 全栈开发 · 负责消息与后端"
+            - button "发消息" [ref=e1303] [cursor=pointer]
+          - generic [ref=e1306]:
+            - generic [ref=e1307]:
+              - generic "苏小满" [ref=e1308]: 苏
+              - generic "离线" [ref=e1309]
+            - generic [ref=e1310]:
+              - strong [ref=e1311]: 苏小满
+              - generic [ref=e1312]: "@suxiaoman · 视觉设计 · 负责界面与纪要"
+            - button "发消息" [ref=e1313] [cursor=pointer]
+          - generic [ref=e1316]:
+            - generic [ref=e1317]:
+              - generic "周予安" [ref=e1318]: 周
+              - generic "离线" [ref=e1319]
+            - generic [ref=e1320]:
+              - strong [ref=e1321]: 周予安
+              - generic [ref=e1322]: "@zhouyuan · 运营策划 · 负责演示与脚本"
+            - button "发消息" [ref=e1323] [cursor=pointer]
+          - generic [ref=e1326]:
+            - generic [ref=e1327]:
+              - generic "王可欣" [ref=e1328]: 王
+              - generic "离线" [ref=e1329]
+            - generic [ref=e1330]:
+              - strong [ref=e1331]: 王可欣
+              - generic [ref=e1332]: "@wangkexin · 体验官 · 新加入的聊天达人"
+            - button "发消息" [ref=e1333] [cursor=pointer]

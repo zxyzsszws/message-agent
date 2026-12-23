@@ -1,0 +1,55 @@
+- generic [ref=e182]:
+  - navigation "主导航" [ref=e183]:
+    - button "微聊首页" [ref=e184] [cursor=pointer]
+    - generic [ref=e187]:
+      - button "消息" [ref=e188] [cursor=pointer]
+      - button "通讯录" [ref=e192] [cursor=pointer]
+      - button "纪要" [ref=e196] [cursor=pointer]
+    - button "小" [ref=e201] [cursor=pointer]:
+      - generic "小新" [ref=e202]: 小
+  - complementary "会话列表" [ref=e203]:
+    - generic [ref=e204]:
+      - searchbox "搜索会话" [ref=e206]
+      - button "发起群聊" [ref=e207] [cursor=pointer]
+    - button "AI 助手 17:34 嗨，我是小微 👋 我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」" [ref=e211] [cursor=pointer]:
+      - generic "AI 助手" [ref=e212]
+      - generic [ref=e215]:
+        - generic [ref=e216]:
+          - generic [ref=e217]: AI 助手
+          - generic [ref=e221]: 17:34
+        - generic [ref=e222]: 嗨，我是小微 👋 我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」
+    - generic [ref=e224]: 本地模式 · 数据保存在本机 SQLite
+  - main [ref=e227]:
+    - generic [ref=e228]:
+      - generic [ref=e229]:
+        - generic [ref=e230]:
+          - generic [ref=e231]:
+            - generic [ref=e232]: AI 助手
+            - generic [ref=e233]: AI
+          - generic [ref=e234]: 本地模式 · 随时在线
+        - button "整理记录" [ref=e237] [cursor=pointer]
+      - generic [ref=e242]:
+        - generic [ref=e243]: 17:34
+        - generic [ref=e245]:
+          - generic "AI 助手" [ref=e246]
+          - generic [ref=e249]:
+            - generic [ref=e250]:
+              - generic [ref=e251]: 小微
+              - generic [ref=e252]: AI
+            - generic "2026-12-22 17:34" [ref=e253]:
+              - paragraph [ref=e254]: 嗨，我是小微 👋我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。
+              - paragraph [ref=e255]: 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」
+            - button "复制" [ref=e257] [cursor=pointer]
+      - generic [ref=e260]:
+        - generic "快捷指令" [ref=e261]:
+          - button "整理一下我们的聊天记录" [ref=e262] [cursor=pointer]
+          - button "你能做什么？" [ref=e266] [cursor=pointer]
+          - button "帮我算一下 (128 + 72) ÷ 4" [ref=e270] [cursor=pointer]
+        - generic [ref=e274]:
+          - generic [ref=e275]:
+            - button "插入表情" [ref=e276] [cursor=pointer]
+            - generic [ref=e279]: Enter 发送 · Shift+Enter 换行 · 也可以直接让我整理聊天记录
+          - generic [ref=e280]:
+            - textbox "输入消息" [ref=e281]:
+              - /placeholder: 和小微聊聊，或让我整理聊天记录…
+            - button "发送" [disabled] [ref=e282]

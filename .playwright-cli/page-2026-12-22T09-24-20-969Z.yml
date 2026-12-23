@@ -1,0 +1,103 @@
+- generic [ref=e109]:
+  - navigation "主导航" [ref=e110]:
+    - button "微聊首页" [ref=e1586] [cursor=pointer]
+    - generic [ref=e1589]:
+      - button "消息" [ref=e1590] [cursor=pointer]
+      - button "通讯录" [ref=e1594] [cursor=pointer]
+      - button "纪要 2" [ref=e1598] [cursor=pointer]:
+        - generic [ref=e1601]: 纪要
+        - generic [ref=e1602]: "2"
+    - button "林" [ref=e1604] [cursor=pointer]:
+      - generic "林知夏" [ref=e1605]: 林
+  - complementary "会话列表" [ref=e130]:
+    - generic [ref=e131]:
+      - searchbox "搜索会话" [ref=e133]
+      - button "发起群聊" [ref=e134] [cursor=pointer]
+    - generic [ref=e137]:
+      - button "AI 助手 17:20 产品研发小组 · 聊天纪要 来源：产品研发小组 · 范围：最近 50 条 · 消息数：21 · 时间：2026-12-20 17:08 2026-12-22 16:46 参与人：林知夏、陈一鸣、苏小满…" [ref=e1606] [cursor=pointer]:
+        - generic "AI 助手" [ref=e1607]
+        - generic [ref=e1610]:
+          - generic [ref=e1611]:
+            - generic [ref=e1612]: AI 助手
+            - generic [ref=e1616]: 17:20
+          - generic [ref=e1617]: 产品研发小组 · 聊天纪要 来源：产品研发小组 · 范围：最近 50 条 · 消息数：21 · 时间：2026-12-20 17:08 2026-12-22 16:46 参与人：林知夏、陈一鸣、苏小满…
+      - 'button "林 陈 演示测试群 17:24 AI 助手: 我是小微，微聊里的 AI 助手 🤖 目前能帮你做这些： • 整理聊天记录：在任意会话右上角点「整理记录」，或在群里 @我 说「整理一下」，也可以私聊我说「整理产品研发小组的聊天记录」。 • 提炼一段…" [ref=e1620] [cursor=pointer]':
+        - generic "演示测试群" [ref=e1621]:
+          - generic [ref=e1622]: 林
+          - generic [ref=e1623]: 陈
+        - generic [ref=e1627]:
+          - generic [ref=e1628]:
+            - generic [ref=e1629]: 演示测试群
+            - generic [ref=e1631]: 17:24
+          - generic [ref=e1632]: "AI 助手: 我是小微，微聊里的 AI 助手 🤖 目前能帮你做这些： • 整理聊天记录：在任意会话右上角点「整理记录」，或在群里 @我 说「整理一下」，也可以私聊我说「整理产品研发小组的聊天记录」。 • 提炼一段…"
+      - 'button "林 陈 苏 周 产品研发小组 16:46 陈一鸣: 收到，我先把本地模式跑通，在线大模型接口后面再定。" [ref=e1634] [cursor=pointer]':
+        - generic "产品研发小组" [ref=e1635]:
+          - generic [ref=e1636]: 林
+          - generic [ref=e1637]: 陈
+          - generic [ref=e1638]: 苏
+          - generic [ref=e1639]: 周
+        - generic [ref=e1640]:
+          - generic [ref=e1641]:
+            - generic [ref=e1642]: 产品研发小组
+            - generic [ref=e1644]: 16:46
+          - generic [ref=e1645]: "陈一鸣: 收到，我先把本地模式跑通，在线大模型接口后面再定。"
+      - button "陈 陈一鸣 12:14 好，做完直接在群里说一声。" [ref=e1647] [cursor=pointer]:
+        - generic "陈一鸣" [ref=e1648]: 陈
+        - generic [ref=e1649]:
+          - generic [ref=e1650]:
+            - generic [ref=e1651]: 陈一鸣
+            - generic [ref=e1653]: 12:14
+          - generic [ref=e1654]: 好，做完直接在群里说一声。
+      - button "苏 苏小满 10:02 可以，就按这个来。" [ref=e1656] [cursor=pointer]:
+        - generic "苏小满" [ref=e1657]: 苏
+        - generic [ref=e1658]:
+          - generic [ref=e1659]:
+            - generic [ref=e1660]: 苏小满
+            - generic [ref=e1662]: 10:02
+          - generic [ref=e1663]: 可以，就按这个来。
+    - generic [ref=e183]: 本地模式 · 数据保存在本机 SQLite
+  - main [ref=e186]:
+    - generic [ref=e1547]:
+      - generic [ref=e1548]:
+        - generic [ref=e1549]:
+          - generic [ref=e1550]: 演示测试群
+          - generic [ref=e1552]: 群聊 · 3 人 · 已接入 AI 助手
+        - generic [ref=e1555]:
+          - button "整理记录" [ref=e1556] [cursor=pointer]
+          - button "群聊信息" [ref=e1560] [cursor=pointer]
+      - generic [ref=e1564]:
+        - generic [ref=e1668]: 17:24
+        - generic [ref=e1670]:
+          - generic "林知夏" [ref=e1671]: 林
+          - generic "2026-12-22 17:24" [ref=e1673]: "@AI助手 你能做什么？"
+        - generic [ref=e1674]:
+          - generic "AI 助手" [ref=e1675]
+          - generic [ref=e1678]:
+            - generic [ref=e1679]:
+              - generic [ref=e1680]: 小微
+              - generic [ref=e1681]: AI
+            - generic "2026-12-22 17:24" [ref=e1682]:
+              - paragraph [ref=e1683]: 我是小微，微聊里的 AI 助手 🤖 目前能帮你做这些：
+              - list [ref=e1684]:
+                - listitem [ref=e1685]:
+                  - strong [ref=e1686]: 整理聊天记录
+                  - text: ：在任意会话右上角点「整理记录」，或在群里 @我 说「整理一下」，也可以私聊我说「整理产品研发小组的聊天记录」。
+                - listitem [ref=e1687]:
+                  - strong [ref=e1688]: 提炼一段文字
+                  - text: ：把内容发给我，前面加上「总结一下：」。
+                - listitem [ref=e1689]:
+                  - strong [ref=e1690]: 聊天搭子
+                  - text: ：算数、查时间、讲冷笑话、给点周末灵感，或者听你聊聊今天。
+              - paragraph [ref=e1691]:
+                - text: 我目前运行在
+                - strong [ref=e1692]: 本地模式
+                - text: ，开放域问题不如在线大模型全面；如果服务端配置了大模型，我会自动升级。
+            - button "复制" [ref=e1694] [cursor=pointer]
+      - generic [ref=e1575]:
+        - generic [ref=e1576]:
+          - button "插入表情" [ref=e1577] [cursor=pointer]
+          - generic [ref=e1580]: 输入 @AI助手 可召唤小微 · Enter 发送
+        - generic [ref=e1581]:
+          - textbox "输入消息" [active] [ref=e1582]:
+            - /placeholder: 输入消息，@AI助手 可召唤小微…
+          - button "发送" [disabled] [ref=e1583]

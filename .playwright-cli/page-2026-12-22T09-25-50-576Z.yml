@@ -1,0 +1,106 @@
+- generic [ref=e109]:
+  - navigation "主导航" [ref=e110]:
+    - button "微聊首页" [ref=e464] [cursor=pointer]
+    - generic [ref=e467]:
+      - button "消息" [ref=e468] [cursor=pointer]
+      - button "通讯录" [ref=e472] [cursor=pointer]
+      - button "纪要 2" [ref=e476] [cursor=pointer]:
+        - generic [ref=e479]: 纪要
+        - generic [ref=e480]: "2"
+    - button "陈" [ref=e482] [cursor=pointer]:
+      - generic "陈一鸣" [ref=e483]: 陈
+  - complementary "会话列表" [ref=e132]:
+    - generic [ref=e133]:
+      - searchbox "搜索会话" [ref=e135]
+      - button "发起群聊" [ref=e136] [cursor=pointer]
+    - generic [ref=e139]:
+      - button "AI 助手 星期六 嗨，我是小微 👋 我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」" [ref=e484] [cursor=pointer]:
+        - generic "AI 助手" [ref=e485]
+        - generic [ref=e488]:
+          - generic [ref=e489]:
+            - generic [ref=e490]: AI 助手
+            - generic [ref=e494]: 星期六
+          - generic [ref=e495]: 嗨，我是小微 👋 我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」
+      - 'button "林 陈 演示测试群 17:25 我: 看到了，收到！" [ref=e498] [cursor=pointer]':
+        - generic "演示测试群" [ref=e499]:
+          - generic [ref=e500]: 林
+          - generic [ref=e501]: 陈
+        - generic [ref=e505]:
+          - generic [ref=e506]:
+            - generic [ref=e507]: 演示测试群
+            - generic [ref=e509]: 17:25
+          - generic [ref=e510]: "我: 看到了，收到！"
+      - 'button "林 陈 苏 周 产品研发小组 16:46 我: 收到，我先把本地模式跑通，在线大模型接口后面再定。" [ref=e512] [cursor=pointer]':
+        - generic "产品研发小组" [ref=e513]:
+          - generic [ref=e514]: 林
+          - generic [ref=e515]: 陈
+          - generic [ref=e516]: 苏
+          - generic [ref=e517]: 周
+        - generic [ref=e518]:
+          - generic [ref=e519]:
+            - generic [ref=e520]: 产品研发小组
+            - generic [ref=e522]: 16:46
+          - generic [ref=e523]: "我: 收到，我先把本地模式跑通，在线大模型接口后面再定。"
+      - button "林 林知夏 12:14 好，做完直接在群里说一声。" [ref=e525] [cursor=pointer]:
+        - generic "林知夏" [ref=e526]: 林
+        - generic [ref=e527]:
+          - generic [ref=e528]:
+            - generic [ref=e529]: 林知夏
+            - generic [ref=e531]: 12:14
+          - generic [ref=e532]: 好，做完直接在群里说一声。
+    - generic [ref=e191]: 本地模式 · 数据保存在本机 SQLite
+  - main [ref=e194]:
+    - generic [ref=e397]:
+      - generic [ref=e398]:
+        - generic [ref=e399]:
+          - generic [ref=e400]: 演示测试群
+          - generic [ref=e402]: 群聊 · 3 人 · 已接入 AI 助手
+        - generic [ref=e405]:
+          - button "整理记录" [ref=e406] [cursor=pointer]
+          - button "群聊信息" [ref=e410] [cursor=pointer]
+      - generic [ref=e414]:
+        - generic [ref=e537]: 17:24
+        - generic [ref=e539]:
+          - generic "林知夏" [ref=e540]: 林
+          - generic [ref=e541]:
+            - generic [ref=e542]: 林知夏
+            - generic "2026-12-22 17:24" [ref=e544]: "@AI助手 你能做什么？"
+        - generic [ref=e545]:
+          - generic "AI 助手" [ref=e546]
+          - generic [ref=e549]:
+            - generic [ref=e550]:
+              - generic [ref=e551]: 小微
+              - generic [ref=e552]: AI
+            - generic "2026-12-22 17:24" [ref=e553]:
+              - paragraph [ref=e554]: 我是小微，微聊里的 AI 助手 🤖 目前能帮你做这些：
+              - list [ref=e555]:
+                - listitem [ref=e556]:
+                  - strong [ref=e557]: 整理聊天记录
+                  - text: ：在任意会话右上角点「整理记录」，或在群里 @我 说「整理一下」，也可以私聊我说「整理产品研发小组的聊天记录」。
+                - listitem [ref=e558]:
+                  - strong [ref=e559]: 提炼一段文字
+                  - text: ：把内容发给我，前面加上「总结一下：」。
+                - listitem [ref=e560]:
+                  - strong [ref=e561]: 聊天搭子
+                  - text: ：算数、查时间、讲冷笑话、给点周末灵感，或者听你聊聊今天。
+              - paragraph [ref=e562]:
+                - text: 我目前运行在
+                - strong [ref=e563]: 本地模式
+                - text: ，开放域问题不如在线大模型全面；如果服务端配置了大模型，我会自动升级。
+            - button "复制" [ref=e565] [cursor=pointer]
+        - generic [ref=e568]:
+          - generic "林知夏" [ref=e569]: 林
+          - generic [ref=e570]:
+            - generic [ref=e571]: 林知夏
+            - generic "2026-12-22 17:25" [ref=e573]: 一鸣，能看到吗？
+        - generic [ref=e574]:
+          - generic "陈一鸣" [ref=e575]: 陈
+          - generic "2026-12-22 17:25" [ref=e577]: 看到了，收到！
+      - generic [ref=e453]:
+        - generic [ref=e454]:
+          - button "插入表情" [ref=e455] [cursor=pointer]
+          - generic [ref=e458]: 输入 @AI助手 可召唤小微 · Enter 发送
+        - generic [ref=e459]:
+          - textbox "输入消息" [active] [ref=e460]:
+            - /placeholder: 输入消息，@AI助手 可召唤小微…
+          - button "发送" [disabled] [ref=e461]

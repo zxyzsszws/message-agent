@@ -1,0 +1,161 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e1185]:
+    - navigation "主导航" [ref=e1186]:
+      - button "微聊首页" [ref=e2018] [cursor=pointer]
+      - generic [ref=e2021]:
+        - button "消息" [ref=e2022] [cursor=pointer]
+        - button "通讯录" [ref=e2026] [cursor=pointer]
+        - button "纪要" [ref=e2030] [cursor=pointer]
+      - button "林" [ref=e2035] [cursor=pointer]:
+        - generic "林知夏" [ref=e2036]: 林
+    - complementary "会话列表" [ref=e1207]:
+      - generic [ref=e1208]:
+        - searchbox "搜索会话" [ref=e1210]
+        - button "发起群聊" [ref=e1211] [cursor=pointer]
+      - generic [ref=e1214]:
+        - button "AI 助手 17:31 嗨，我是小微 👋 我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」" [ref=e2037] [cursor=pointer]:
+          - generic "AI 助手" [ref=e2038]
+          - generic [ref=e2041]:
+            - generic [ref=e2042]:
+              - generic [ref=e2043]: AI 助手
+              - generic [ref=e2047]: 17:31
+            - generic [ref=e2048]: 嗨，我是小微 👋 我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」
+        - 'button "林 陈 苏 周 产品研发小组 17:11 陈一鸣: 收到，我先把本地模式跑通，在线大模型接口后面再定。" [ref=e2051] [cursor=pointer]':
+          - generic "产品研发小组" [ref=e2052]:
+            - generic [ref=e2053]: 林
+            - generic [ref=e2054]: 陈
+            - generic [ref=e2055]: 苏
+            - generic [ref=e2056]: 周
+          - generic [ref=e2057]:
+            - generic [ref=e2058]:
+              - generic [ref=e2059]: 产品研发小组
+              - generic [ref=e2061]: 17:11
+            - generic [ref=e2062]: "陈一鸣: 收到，我先把本地模式跑通，在线大模型接口后面再定。"
+        - button "陈 陈一鸣 12:39 好，做完直接在群里说一声。" [ref=e2064] [cursor=pointer]:
+          - generic "陈一鸣" [ref=e2065]: 陈
+          - generic [ref=e2066]:
+            - generic [ref=e2067]:
+              - generic [ref=e2068]: 陈一鸣
+              - generic [ref=e2070]: 12:39
+            - generic [ref=e2071]: 好，做完直接在群里说一声。
+        - button "苏 苏小满 10:27 可以，就按这个来。" [ref=e2073] [cursor=pointer]:
+          - generic "苏小满" [ref=e2074]: 苏
+          - generic [ref=e2075]:
+            - generic [ref=e2076]:
+              - generic [ref=e2077]: 苏小满
+              - generic [ref=e2079]: 10:27
+            - generic [ref=e2080]: 可以，就按这个来。
+      - generic [ref=e1261]: 本地模式 · 数据保存在本机 SQLite
+    - main [ref=e1264]:
+      - generic [ref=e1386]:
+        - generic [ref=e1387]:
+          - generic [ref=e1388]:
+            - generic [ref=e1389]: 产品研发小组
+            - generic [ref=e1391]: 群聊 · 5 人 · 已接入 AI 助手
+          - generic [ref=e1394]:
+            - button "整理记录" [ref=e1395] [cursor=pointer]
+            - button "群聊信息" [ref=e1399] [cursor=pointer]
+        - generic [ref=e1403]:
+          - generic [ref=e1404]: 12月20日 17:33
+          - generic [ref=e1406]:
+            - generic "林知夏" [ref=e1407]: 林
+            - generic "2026-12-20 17:33" [ref=e1409]: 大家好，今天把「微聊 1.0」的原型范围对齐一下。目标这周五前能演示私聊、群聊和 AI 助手。
+          - generic [ref=e1410]:
+            - generic "陈一鸣" [ref=e1411]: 陈
+            - generic [ref=e1412]:
+              - generic [ref=e1413]: 陈一鸣
+              - generic "2026-12-20 17:34" [ref=e1415]: 收到。后端我建议用 Node.js + SQLite，实时消息先用 SSE，原型阶段够用也稳定。
+          - generic [ref=e1416]:
+            - generic "苏小满" [ref=e1417]: 苏
+            - generic [ref=e1418]:
+              - generic [ref=e1419]: 苏小满
+              - generic "2026-12-20 17:35" [ref=e1421]: 设计稿我今天下班前出第一版，主色还是微信绿，布局按桌面端三栏来。
+          - generic [ref=e1422]:
+            - generic "周予安" [ref=e1423]: 周
+            - generic [ref=e1424]:
+              - generic [ref=e1425]: 周予安
+              - generic "2026-12-20 17:37" [ref=e1427]: 我这边准备演示脚本和种子数据，最好有 2 个群聊、3 个私聊，看起来不空。
+          - generic [ref=e1428]:
+            - generic "林知夏" [ref=e1429]: 林
+            - generic "2026-12-20 17:38" [ref=e1431]: 可以，那就先做私聊、群聊、AI 助手和聊天记录整理，其他功能先不进这版。
+          - generic [ref=e1432]:
+            - generic "陈一鸣" [ref=e1433]: 陈
+            - generic [ref=e1434]:
+              - generic [ref=e1435]: 陈一鸣
+              - generic "2026-12-20 17:39" [ref=e1437]: 明白，那我今晚先把消息收发和会话列表搭起来。
+          - generic [ref=e1438]: 昨天 17:33
+          - generic [ref=e1440]:
+            - generic "苏小满" [ref=e1441]: 苏
+            - generic [ref=e1442]:
+              - generic [ref=e1443]: 苏小满
+              - generic "2026-12-21 17:33" [ref=e1445]: 高保真好了，侧边栏我加了「纪要」入口，整理结果可以统一查看和导出。
+          - generic [ref=e1446]:
+            - generic "林知夏" [ref=e1447]: 林
+            - generic "2026-12-21 17:34" [ref=e1449]: 这个好，整理结果要有结论、待办和未解决问题，不要只做简单摘要。
+          - generic [ref=e1450]:
+            - generic "周予安" [ref=e1451]: 周
+            - generic [ref=e1452]:
+              - generic [ref=e1453]: 周予安
+              - generic "2026-12-21 17:36" [ref=e1455]: 演示账号我准备了 5 个，密码统一 123456，登录页可以一键体验。
+          - generic [ref=e1456]:
+            - generic "陈一鸣" [ref=e1457]: 陈
+            - generic [ref=e1458]:
+              - generic [ref=e1459]: 陈一鸣
+              - generic "2026-12-21 17:37" [ref=e1461]: 群聊里 @AI助手 也会触发回复，私聊 AI 助手直接对话就行。
+          - generic [ref=e1462]:
+            - generic "苏小满" [ref=e1463]: 苏
+            - generic [ref=e1464]:
+              - generic [ref=e1465]: 苏小满
+              - generic "2026-12-21 17:39" [ref=e1467]: 那空状态和加载状态我也补一下，避免演示时白屏。
+          - generic [ref=e1468]:
+            - generic "林知夏" [ref=e1469]: 林
+            - generic "2026-12-21 17:41" [ref=e1471]: 截止时间确认一下：周四晚上封版，周五上午 10 点内部演示。
+          - generic [ref=e1472]:
+            - generic "陈一鸣" [ref=e1473]: 陈
+            - generic [ref=e1474]:
+              - generic [ref=e1475]: 陈一鸣
+              - generic "2026-12-21 17:42" [ref=e1477]: 没问题，我周四 18:00 前把可演示版本发到群里。
+          - generic [ref=e1478]:
+            - generic "周予安" [ref=e1479]: 周
+            - generic [ref=e1480]:
+              - generic [ref=e1481]: 周予安
+              - generic "2026-12-21 17:44" [ref=e1483]: 我负责周五上午的演示环境和讲解，周四下午彩排一次。
+          - generic [ref=e1484]:
+            - generic "林知夏" [ref=e1485]: 林
+            - generic "2026-12-21 17:47" [ref=e1487]: 还有两个问题没定：群聊头像先用自动生成还是上传？历史记录整理默认取最近 50 条还是全部？
+          - generic [ref=e1488]:
+            - generic "苏小满" [ref=e1489]: 苏
+            - generic [ref=e1490]:
+              - generic [ref=e1491]: 苏小满
+              - generic "2026-12-21 17:48" [ref=e1493]: 头像先自动生成吧？上传可以放到下一版。整理范围我倾向让用户自己选。
+          - generic [ref=e1494]:
+            - generic "陈一鸣" [ref=e1495]: 陈
+            - generic [ref=e1496]:
+              - generic [ref=e1497]: 陈一鸣
+              - generic "2026-12-21 17:50" [ref=e1499]: 同意头像下版再做。整理范围做成可选：最近 50 条、最近 7 天、全部。
+          - generic [ref=e1500]:
+            - generic "林知夏" [ref=e1501]: 林
+            - generic "2026-12-21 17:51" [ref=e1503]: 好，那这两个问题就这么定：群头像自动生成，整理范围用户可选。
+          - generic [ref=e1504]: 17:07
+          - generic [ref=e1506]:
+            - generic "周予安" [ref=e1507]: 周
+            - generic [ref=e1508]:
+              - generic [ref=e1509]: 周予安
+              - generic "2026-12-22 17:07" [ref=e1511]: 提醒一下，演示时记得先展示群聊里 @AI助手 整理记录，再展示纪要导出。
+          - generic [ref=e1512]:
+            - generic "林知夏" [ref=e1513]: 林
+            - generic "2026-12-22 17:09" [ref=e1515]: 另外，在线大模型接口默认接哪家还没定，大家有建议吗？
+          - generic [ref=e1516]:
+            - generic "陈一鸣" [ref=e1517]: 陈
+            - generic [ref=e1518]:
+              - generic [ref=e1519]: 陈一鸣
+              - generic "2026-12-22 17:11" [ref=e1521]: 收到，我先把本地模式跑通，在线大模型接口后面再定。
+        - generic [ref=e1523]:
+          - generic [ref=e1524]:
+            - button "插入表情" [ref=e1525] [cursor=pointer]
+            - generic [ref=e1528]: 输入 @AI助手 可召唤小微 · Enter 发送
+          - generic [ref=e1529]:
+            - textbox "输入消息" [ref=e1530]:
+              - /placeholder: 输入消息，@AI助手 可召唤小微…
+            - button "发送" [disabled] [ref=e1531]
+  - generic: 纪要已删除

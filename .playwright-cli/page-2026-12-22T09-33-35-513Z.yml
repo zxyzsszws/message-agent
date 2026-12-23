@@ -1,0 +1,78 @@
+- generic [ref=e3]:
+  - generic [ref=e4]:
+    - generic [ref=e5]:
+      - text: 微聊
+      - generic [ref=e9]: WeTalk
+    - generic [ref=e10]:
+      - generic [ref=e11]: 轻量社交 · AI 原生
+      - heading [level=1] [ref=e13]:
+        - text: 把聊天，变成
+        - emphasis [ref=e14]: 可执行的纪要。
+      - paragraph [ref=e15]: 一个开箱即用的即时通讯原型：私聊、群聊、AI 助手，还能把散落的聊天记录整理成结论、待办和待确认问题。
+      - generic [ref=e16]:
+        - generic [ref=e17]: 实时私聊与群聊
+        - generic [ref=e21]: 群内 @AI 助手
+        - generic [ref=e25]: 一键整理聊天记录
+        - generic [ref=e29]: 纪要归档与 Markdown 导出
+    - generic [aria-hidden] [ref=e33]:
+      - generic [ref=e34]:
+        - generic [ref=e35]: 林
+        - generic [ref=e36]:
+          - generic [ref=e37]: 林知夏 · 产品研发小组
+          - paragraph [ref=e38]: 截止时间确认一下：周四晚上封版，周五上午 10 点内部演示。
+      - generic [ref=e39]:
+        - generic [ref=e40]:
+          - text: AI 纪要
+          - generic [ref=e43]: 刚刚生成
+        - list [ref=e44]:
+          - listitem [ref=e45]: 结论：群头像自动生成，整理范围用户可选
+          - listitem [ref=e46]: 待办：陈一鸣 · 周四 18:00 前发出演示版
+          - listitem [ref=e47]: 待确认：在线大模型接口默认接哪家
+    - generic [ref=e48]:
+      - generic [ref=e49]: Prototype v1.0
+      - generic [ref=e50]: ·
+      - generic [ref=e51]: Node.js + SQLite
+      - generic [ref=e52]: ·
+      - generic [ref=e53]: 数据保存在本机
+  - generic [ref=e55]:
+    - generic [ref=e56]:
+      - heading "开始体验" [level=2] [ref=e57]
+      - paragraph [ref=e58]: 选择一个演示账号一键进入，或登录 / 注册一个新账号。
+    - tablist "登录方式" [ref=e59]:
+      - tab "一键体验" [selected] [ref=e60] [cursor=pointer]
+      - tab "登录" [ref=e61] [cursor=pointer]
+      - tab "注册" [ref=e62] [cursor=pointer]
+    - generic [ref=e63]:
+      - button "林 林知夏 产品经理 · 负责原型范围与排期 进入" [ref=e64] [cursor=pointer]:
+        - generic "林知夏" [ref=e65]: 林
+        - generic [ref=e66]:
+          - strong [ref=e67]: 林知夏
+          - generic [ref=e68]: 产品经理 · 负责原型范围与排期
+        - generic [ref=e69]: 进入
+      - button "陈 陈一鸣 全栈开发 · 负责消息与后端 进入" [ref=e72] [cursor=pointer]:
+        - generic "陈一鸣" [ref=e73]: 陈
+        - generic [ref=e74]:
+          - strong [ref=e75]: 陈一鸣
+          - generic [ref=e76]: 全栈开发 · 负责消息与后端
+        - generic [ref=e77]: 进入
+      - button "苏 苏小满 视觉设计 · 负责界面与纪要 进入" [ref=e80] [cursor=pointer]:
+        - generic "苏小满" [ref=e81]: 苏
+        - generic [ref=e82]:
+          - strong [ref=e83]: 苏小满
+          - generic [ref=e84]: 视觉设计 · 负责界面与纪要
+        - generic [ref=e85]: 进入
+      - button "周 周予安 运营策划 · 负责演示与脚本 进入" [ref=e88] [cursor=pointer]:
+        - generic "周予安" [ref=e89]: 周
+        - generic [ref=e90]:
+          - strong [ref=e91]: 周予安
+          - generic [ref=e92]: 运营策划 · 负责演示与脚本
+        - generic [ref=e93]: 进入
+      - button "王 王可欣 体验官 · 新加入的聊天达人 进入" [ref=e96] [cursor=pointer]:
+        - generic "王可欣" [ref=e97]: 王
+        - generic [ref=e98]:
+          - strong [ref=e99]: 王可欣
+          - generic [ref=e100]: 体验官 · 新加入的聊天达人
+        - generic [ref=e101]: 进入
+    - paragraph [ref=e104]:
+      - generic [ref=e107]: 任选一个演示账号一键进入。想体验互发消息？用无痕窗口再进入另一个账号即可（演示账号密码统一为 123456）。
+    - paragraph [ref=e108]: 微聊 WeTalk · 即时通讯与 AI 纪要原型

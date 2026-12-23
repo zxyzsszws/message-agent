@@ -1,0 +1,59 @@
+- generic [ref=e859]:
+  - generic [ref=e860]:
+    - generic [ref=e861]:
+      - text: 微聊
+      - generic [ref=e865]: WeTalk
+    - generic [ref=e866]:
+      - generic [ref=e867]: 轻量社交 · AI 原生
+      - heading [level=1] [ref=e869]:
+        - text: 把聊天，变成
+        - emphasis [ref=e870]: 可执行的纪要。
+      - paragraph [ref=e871]: 一个开箱即用的即时通讯原型：私聊、群聊、AI 助手，还能把散落的聊天记录整理成结论、待办和待确认问题。
+      - generic [ref=e872]:
+        - generic [ref=e873]: 实时私聊与群聊
+        - generic [ref=e877]: 群内 @AI 助手
+        - generic [ref=e881]: 一键整理聊天记录
+        - generic [ref=e885]: 纪要归档与 Markdown 导出
+    - generic [aria-hidden] [ref=e889]:
+      - generic [ref=e890]:
+        - generic [ref=e891]: 林
+        - generic [ref=e892]:
+          - generic [ref=e893]: 林知夏 · 产品研发小组
+          - paragraph [ref=e894]: 截止时间确认一下：周四晚上封版，周五上午 10 点内部演示。
+      - generic [ref=e895]:
+        - generic [ref=e896]:
+          - text: AI 纪要
+          - generic [ref=e899]: 刚刚生成
+        - list [ref=e900]:
+          - listitem [ref=e901]: 结论：群头像自动生成，整理范围用户可选
+          - listitem [ref=e902]: 待办：陈一鸣 · 周四 18:00 前发出演示版
+          - listitem [ref=e903]: 待确认：在线大模型接口默认接哪家
+    - generic [ref=e904]:
+      - generic [ref=e905]: Prototype v1.0
+      - generic [ref=e906]: ·
+      - generic [ref=e907]: Node.js + SQLite
+      - generic [ref=e908]: ·
+      - generic [ref=e909]: 数据保存在本机
+  - generic [ref=e911]:
+    - generic [ref=e912]:
+      - heading "开始体验" [level=2] [ref=e913]
+      - paragraph [ref=e914]: 选择一个演示账号一键进入，或登录 / 注册一个新账号。
+    - tablist "登录方式" [ref=e915]:
+      - tab "一键体验" [ref=e916] [cursor=pointer]
+      - tab "登录" [selected] [ref=e917] [cursor=pointer]
+      - tab "注册" [ref=e918] [cursor=pointer]
+    - generic [ref=e919]:
+      - generic [ref=e920]:
+        - generic [ref=e921]: 账号
+        - textbox "账号" [ref=e922]:
+          - /placeholder: 例如 linzhixia
+          - text: xiaoxin
+      - generic [ref=e923]:
+        - generic [ref=e924]: 密码
+        - textbox "密码" [ref=e925]:
+          - /placeholder: 请输入密码
+          - text: wrongpass
+      - generic [ref=e929]: 账号或密码不正确
+      - button "登录" [ref=e926] [cursor=pointer]
+      - paragraph [ref=e927]: 演示账号的密码统一为 123456
+    - paragraph [ref=e928]: 微聊 WeTalk · 即时通讯与 AI 纪要原型

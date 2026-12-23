@@ -1,0 +1,89 @@
+- generic [ref=e109]:
+  - navigation "主导航" [ref=e110]:
+    - button "微聊首页" [ref=e111] [cursor=pointer]
+    - generic [ref=e114]:
+      - button "消息 2" [ref=e115] [cursor=pointer]:
+        - generic [ref=e118]: 消息
+        - generic [ref=e119]: "2"
+      - button "通讯录" [ref=e120] [cursor=pointer]
+      - button "纪要 2" [ref=e124] [cursor=pointer]:
+        - generic [ref=e127]: 纪要
+        - generic [ref=e128]: "2"
+    - button "陈" [ref=e130] [cursor=pointer]:
+      - generic "陈一鸣" [ref=e131]: 陈
+  - complementary "会话列表" [ref=e132]:
+    - generic [ref=e133]:
+      - searchbox "搜索会话" [ref=e135]
+      - button "发起群聊" [ref=e136] [cursor=pointer]
+    - generic [ref=e139]:
+      - button "AI 助手 星期六 嗨，我是小微 👋 我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」" [ref=e140] [cursor=pointer]:
+        - generic "AI 助手" [ref=e141]
+        - generic [ref=e144]:
+          - generic [ref=e145]:
+            - generic [ref=e146]: AI 助手
+            - generic [ref=e150]: 星期六
+          - generic [ref=e151]: 嗨，我是小微 👋 我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」
+      - 'button "林 陈 演示测试群 17:24 AI 助手: 我是小微，微聊里的 AI 助手 🤖 目前能帮你做这些： • 整理聊天记录：在任意会话右上角点「整理记录」，或在群里 @我 说「整理一下」，也可以私聊我说「整理产品研发小组的聊天记录」。 • 提炼一段… 2" [ref=e154] [cursor=pointer]':
+        - generic "演示测试群" [ref=e155]:
+          - generic [ref=e156]: 林
+          - generic [ref=e157]: 陈
+        - generic [ref=e161]:
+          - generic [ref=e162]:
+            - generic [ref=e163]: 演示测试群
+            - generic [ref=e165]: 17:24
+          - generic [ref=e166]:
+            - generic [ref=e167]: "AI 助手: 我是小微，微聊里的 AI 助手 🤖 目前能帮你做这些： • 整理聊天记录：在任意会话右上角点「整理记录」，或在群里 @我 说「整理一下」，也可以私聊我说「整理产品研发小组的聊天记录」。 • 提炼一段…"
+            - generic [ref=e168]: "2"
+      - 'button "林 陈 苏 周 产品研发小组 16:46 我: 收到，我先把本地模式跑通，在线大模型接口后面再定。" [ref=e169] [cursor=pointer]':
+        - generic "产品研发小组" [ref=e170]:
+          - generic [ref=e171]: 林
+          - generic [ref=e172]: 陈
+          - generic [ref=e173]: 苏
+          - generic [ref=e174]: 周
+        - generic [ref=e175]:
+          - generic [ref=e176]:
+            - generic [ref=e177]: 产品研发小组
+            - generic [ref=e179]: 16:46
+          - generic [ref=e180]: "我: 收到，我先把本地模式跑通，在线大模型接口后面再定。"
+      - button "林 林知夏 12:14 好，做完直接在群里说一声。" [ref=e182] [cursor=pointer]:
+        - generic "林知夏" [ref=e183]: 林
+        - generic [ref=e184]:
+          - generic [ref=e185]:
+            - generic [ref=e186]: 林知夏
+            - generic [ref=e188]: 12:14
+          - generic [ref=e189]: 好，做完直接在群里说一声。
+    - generic [ref=e191]: 本地模式 · 数据保存在本机 SQLite
+  - main [ref=e194]:
+    - generic [ref=e195]:
+      - generic [ref=e196]:
+        - generic [ref=e197]:
+          - generic [ref=e198]:
+            - generic [ref=e199]: AI 助手
+            - generic [ref=e200]: AI
+          - generic [ref=e201]: 本地模式 · 随时在线
+        - button "整理记录" [ref=e204] [cursor=pointer]
+      - generic [ref=e209]:
+        - generic [ref=e210]: 12月19日 17:08
+        - generic [ref=e212]:
+          - generic "AI 助手" [ref=e213]
+          - generic [ref=e216]:
+            - generic [ref=e217]:
+              - generic [ref=e218]: 小微
+              - generic [ref=e219]: AI
+            - generic "2026-12-19 17:08" [ref=e220]:
+              - paragraph [ref=e221]: 嗨，我是小微 👋我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。
+              - paragraph [ref=e222]: 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」
+            - button "复制" [ref=e224] [cursor=pointer]
+      - generic [ref=e227]:
+        - generic "快捷指令" [ref=e228]:
+          - button "整理「演示测试群」的聊天记录" [ref=e229] [cursor=pointer]
+          - button "你能做什么？" [ref=e233] [cursor=pointer]
+          - button "帮我算一下 (128 + 72) ÷ 4" [ref=e237] [cursor=pointer]
+        - generic [ref=e241]:
+          - generic [ref=e242]:
+            - button "插入表情" [ref=e243] [cursor=pointer]
+            - generic [ref=e246]: Enter 发送 · Shift+Enter 换行 · 也可以直接让我整理聊天记录
+          - generic [ref=e247]:
+            - textbox "输入消息" [ref=e248]:
+              - /placeholder: 和小微聊聊，或让我整理聊天记录…
+            - button "发送" [disabled] [ref=e249]

@@ -1,0 +1,50 @@
+- generic [ref=e182]:
+  - navigation "主导航" [ref=e183]:
+    - button "微聊首页" [ref=e647] [cursor=pointer]
+    - generic [ref=e650]:
+      - button "消息" [ref=e651] [cursor=pointer]
+      - button "通讯录" [ref=e655] [cursor=pointer]
+      - button "纪要" [ref=e659] [cursor=pointer]
+    - button "小" [ref=e664] [cursor=pointer]:
+      - generic "小新" [ref=e665]: 小
+  - complementary "会话列表" [ref=e203]:
+    - generic [ref=e204]:
+      - searchbox "搜索会话" [ref=e206]
+      - button "发起群聊" [ref=e207] [cursor=pointer]
+    - generic [ref=e210]:
+      - button "AI 助手 17:34 嗨，我是小微 👋 我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」" [ref=e666] [cursor=pointer]:
+        - generic "AI 助手" [ref=e667]
+        - generic [ref=e670]:
+          - generic [ref=e671]:
+            - generic [ref=e672]: AI 助手
+            - generic [ref=e676]: 17:34
+          - generic [ref=e677]: 嗨，我是小微 👋 我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」
+      - button "王 王可欣 17:35 可欣你好，周六有空一起喝咖啡吗？🥹" [ref=e680] [cursor=pointer]:
+        - generic "王可欣" [ref=e681]: 王
+        - generic [ref=e682]:
+          - generic [ref=e683]:
+            - generic [ref=e684]: 王可欣
+            - generic [ref=e686]: 17:35
+          - generic [ref=e687]: 可欣你好，周六有空一起喝咖啡吗？🥹
+    - generic [ref=e224]: 本地模式 · 数据保存在本机 SQLite
+  - main [ref=e227]:
+    - generic [ref=e689]:
+      - generic [ref=e690]:
+        - generic [ref=e691]:
+          - generic [ref=e692]: 王可欣
+          - generic [ref=e694]: 离线 · @wangkexin
+        - button "整理记录" [ref=e697] [cursor=pointer]
+      - generic [ref=e702]:
+        - generic [ref=e703]: 17:35
+        - generic [ref=e705]:
+          - generic "小新" [ref=e706]: 小
+          - generic "2026-12-22 17:35" [ref=e708]: 可欣你好，周六有空一起喝咖啡吗？🥹
+      - generic [ref=e710]:
+        - generic [ref=e711]:
+          - button "插入表情" [ref=e712] [cursor=pointer]
+          - generic [ref=e715]: Enter 发送 · Shift+Enter 换行
+        - generic [ref=e716]:
+          - textbox "输入消息" [active] [ref=e717]:
+            - /placeholder: 输入消息…
+            - text: 这是一条还没发出去的草稿
+          - button "发送" [ref=e718] [cursor=pointer]

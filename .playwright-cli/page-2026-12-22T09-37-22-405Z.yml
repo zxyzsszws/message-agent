@@ -1,0 +1,85 @@
+- generic [ref=e1185]:
+  - navigation "主导航" [ref=e1186]:
+    - button "微聊首页" [ref=e1187] [cursor=pointer]
+    - generic [ref=e1190]:
+      - button "消息 2" [ref=e1191] [cursor=pointer]:
+        - generic [ref=e1194]: 消息
+        - generic [ref=e1195]: "2"
+      - button "通讯录" [ref=e1196] [cursor=pointer]
+      - button "纪要" [ref=e1200] [cursor=pointer]
+    - button "林" [ref=e1205] [cursor=pointer]:
+      - generic "林知夏" [ref=e1206]: 林
+  - complementary "会话列表" [ref=e1207]:
+    - generic [ref=e1208]:
+      - searchbox "搜索会话" [ref=e1210]
+      - button "发起群聊" [ref=e1211] [cursor=pointer]
+    - generic [ref=e1214]:
+      - button "AI 助手 17:31 嗨，我是小微 👋 我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」" [ref=e1215] [cursor=pointer]:
+        - generic "AI 助手" [ref=e1216]
+        - generic [ref=e1219]:
+          - generic [ref=e1220]:
+            - generic [ref=e1221]: AI 助手
+            - generic [ref=e1225]: 17:31
+          - generic [ref=e1226]: 嗨，我是小微 👋 我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」
+      - 'button "林 陈 苏 周 产品研发小组 17:11 陈一鸣: 收到，我先把本地模式跑通，在线大模型接口后面再定。 2" [ref=e1229] [cursor=pointer]':
+        - generic "产品研发小组" [ref=e1230]:
+          - generic [ref=e1231]: 林
+          - generic [ref=e1232]: 陈
+          - generic [ref=e1233]: 苏
+          - generic [ref=e1234]: 周
+        - generic [ref=e1235]:
+          - generic [ref=e1236]:
+            - generic [ref=e1237]: 产品研发小组
+            - generic [ref=e1239]: 17:11
+          - generic [ref=e1240]:
+            - generic [ref=e1241]: "陈一鸣: 收到，我先把本地模式跑通，在线大模型接口后面再定。"
+            - generic [ref=e1242]: "2"
+      - button "陈 陈一鸣 12:39 好，做完直接在群里说一声。" [ref=e1243] [cursor=pointer]:
+        - generic "陈一鸣" [ref=e1244]: 陈
+        - generic [ref=e1245]:
+          - generic [ref=e1246]:
+            - generic [ref=e1247]: 陈一鸣
+            - generic [ref=e1249]: 12:39
+          - generic [ref=e1250]: 好，做完直接在群里说一声。
+      - button "苏 苏小满 10:27 可以，就按这个来。" [ref=e1252] [cursor=pointer]:
+        - generic "苏小满" [ref=e1253]: 苏
+        - generic [ref=e1254]:
+          - generic [ref=e1255]:
+            - generic [ref=e1256]: 苏小满
+            - generic [ref=e1258]: 10:27
+          - generic [ref=e1259]: 可以，就按这个来。
+    - generic [ref=e1261]: 本地模式 · 数据保存在本机 SQLite
+  - main [ref=e1264]:
+    - generic [ref=e1265]:
+      - generic [ref=e1266]:
+        - generic [ref=e1267]:
+          - generic [ref=e1268]:
+            - generic [ref=e1269]: AI 助手
+            - generic [ref=e1270]: AI
+          - generic [ref=e1271]: 本地模式 · 随时在线
+        - button "整理记录" [ref=e1274] [cursor=pointer]
+      - generic [ref=e1279]:
+        - generic [ref=e1280]: 17:31
+        - generic [ref=e1282]:
+          - generic "AI 助手" [ref=e1283]
+          - generic [ref=e1286]:
+            - generic [ref=e1287]:
+              - generic [ref=e1288]: 小微
+              - generic [ref=e1289]: AI
+            - generic "2026-12-22 17:31" [ref=e1290]:
+              - paragraph [ref=e1291]: 嗨，我是小微 👋我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。
+              - paragraph [ref=e1292]: 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」
+            - button "复制" [ref=e1294] [cursor=pointer]
+      - generic [ref=e1297]:
+        - generic "快捷指令" [ref=e1298]:
+          - button "整理「产品研发小组」的聊天记录" [ref=e1299] [cursor=pointer]
+          - button "你能做什么？" [ref=e1303] [cursor=pointer]
+          - button "帮我算一下 (128 + 72) ÷ 4" [ref=e1307] [cursor=pointer]
+        - generic [ref=e1311]:
+          - generic [ref=e1312]:
+            - button "插入表情" [ref=e1313] [cursor=pointer]
+            - generic [ref=e1316]: Enter 发送 · Shift+Enter 换行 · 也可以直接让我整理聊天记录
+          - generic [ref=e1317]:
+            - textbox "输入消息" [ref=e1318]:
+              - /placeholder: 和小微聊聊，或让我整理聊天记录…
+            - button "发送" [disabled] [ref=e1319]

@@ -1,0 +1,159 @@
+- generic [ref=e109]:
+  - navigation "主导航" [ref=e110]:
+    - button "微聊首页" [ref=e244] [cursor=pointer]
+    - generic [ref=e247]:
+      - button "消息" [ref=e248] [cursor=pointer]
+      - button "通讯录" [ref=e252] [cursor=pointer]
+      - button "纪要 1" [ref=e256] [cursor=pointer]:
+        - generic [ref=e259]: 纪要
+        - generic [ref=e260]: "1"
+    - button "林" [ref=e262] [cursor=pointer]:
+      - generic "林知夏" [ref=e263]: 林
+  - complementary "会话列表" [ref=e130]:
+    - generic [ref=e131]:
+      - searchbox "搜索会话" [ref=e133]
+      - button "发起群聊" [ref=e134] [cursor=pointer]
+    - generic [ref=e137]:
+      - button "AI 助手 17:20 产品研发小组 · 聊天纪要 来源：产品研发小组 · 范围：最近 50 条 · 消息数：21 · 时间：2026-12-20 17:08 2026-12-22 16:46 参与人：林知夏、陈一鸣、苏小满…" [ref=e264] [cursor=pointer]:
+        - generic "AI 助手" [ref=e265]
+        - generic [ref=e268]:
+          - generic [ref=e269]:
+            - generic [ref=e270]: AI 助手
+            - generic [ref=e274]: 17:20
+          - generic [ref=e275]: 产品研发小组 · 聊天纪要 来源：产品研发小组 · 范围：最近 50 条 · 消息数：21 · 时间：2026-12-20 17:08 2026-12-22 16:46 参与人：林知夏、陈一鸣、苏小满…
+      - 'button "林 陈 苏 周 产品研发小组 16:46 陈一鸣: 收到，我先把本地模式跑通，在线大模型接口后面再定。" [ref=e278] [cursor=pointer]':
+        - generic "产品研发小组" [ref=e279]:
+          - generic [ref=e280]: 林
+          - generic [ref=e281]: 陈
+          - generic [ref=e282]: 苏
+          - generic [ref=e283]: 周
+        - generic [ref=e284]:
+          - generic [ref=e285]:
+            - generic [ref=e286]: 产品研发小组
+            - generic [ref=e288]: 16:46
+          - generic [ref=e289]: "陈一鸣: 收到，我先把本地模式跑通，在线大模型接口后面再定。"
+      - button "陈 陈一鸣 12:14 好，做完直接在群里说一声。" [ref=e291] [cursor=pointer]:
+        - generic "陈一鸣" [ref=e292]: 陈
+        - generic [ref=e293]:
+          - generic [ref=e294]:
+            - generic [ref=e295]: 陈一鸣
+            - generic [ref=e297]: 12:14
+          - generic [ref=e298]: 好，做完直接在群里说一声。
+      - button "苏 苏小满 10:02 可以，就按这个来。" [ref=e300] [cursor=pointer]:
+        - generic "苏小满" [ref=e301]: 苏
+        - generic [ref=e302]:
+          - generic [ref=e303]:
+            - generic [ref=e304]: 苏小满
+            - generic [ref=e306]: 10:02
+          - generic [ref=e307]: 可以，就按这个来。
+    - generic [ref=e183]: 本地模式 · 数据保存在本机 SQLite
+  - main [ref=e186]:
+    - generic [ref=e187]:
+      - generic [ref=e188]:
+        - generic [ref=e189]:
+          - generic [ref=e190]:
+            - generic [ref=e309]: AI 助手
+            - generic [ref=e310]: AI
+          - generic [ref=e193]: 本地模式 · 随时在线
+        - button "整理记录" [ref=e196] [cursor=pointer]
+      - generic [ref=e201]:
+        - generic [ref=e312]: 12月19日 17:08
+        - generic [ref=e314]:
+          - generic "AI 助手" [ref=e315]
+          - generic [ref=e318]:
+            - generic [ref=e319]:
+              - generic [ref=e320]: 小微
+              - generic [ref=e321]: AI
+            - generic "2026-12-19 17:08" [ref=e322]:
+              - paragraph [ref=e323]: 嗨，我是小微 👋我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。
+              - paragraph [ref=e324]: 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」
+            - button "复制" [ref=e326] [cursor=pointer]
+        - generic [ref=e329]: 17:20
+        - generic [ref=e331]:
+          - generic "林知夏" [ref=e332]: 林
+          - generic "2026-12-22 17:20" [ref=e334]: 整理「产品研发小组」的聊天记录
+        - generic [ref=e335]:
+          - generic "AI 助手" [ref=e336]
+          - generic [ref=e339]:
+            - generic [ref=e340]:
+              - generic [ref=e341]: 小微
+              - generic [ref=e342]: AI
+            - generic "2026-12-22 17:20" [ref=e343]:
+              - heading "产品研发小组 · 聊天纪要" [level=1] [ref=e344]
+              - blockquote [ref=e345]:
+                - paragraph [ref=e346]: 来源：产品研发小组 · 范围：最近 50 条 · 消息数：21 · 时间：2026-12-20 17:08 ~ 2026-12-22 16:46
+                - paragraph [ref=e347]: 参与人：林知夏、陈一鸣、苏小满、周予安 · 整理方式：本地模式 · 生成时间：2026-12-22 17:20
+              - heading "概要" [level=2] [ref=e348]
+              - paragraph [ref=e349]: 本次「产品研发小组」的聊天发生在 12月20日 至 12月22日，共有 4 位成员参与、21 条消息。讨论主要围绕「技术方案 · 原型范围」、「规则确认 · 聊天记录整理」、「收尾与待定事项」展开，共整理出 4 项结论、7 项待办、1 个待确认问题。
+              - heading "核心议题" [level=2] [ref=e350]
+              - heading "1. 技术方案 · 原型范围" [level=3] [ref=e351]
+              - list [ref=e352]:
+                - listitem [ref=e353]: 大家好，今天把「微聊 1.0」的原型范围对齐一下。目标这周五前能演示私聊、群聊和 AI 助手。
+                - listitem [ref=e354]: 后端我建议用 Node.js + SQLite，实时消息先用 SSE，原型阶段够用也稳定。
+                - listitem [ref=e355]: 我这边准备演示脚本和种子数据，最好有 2 个群聊、3 个私聊，看起来不空。
+              - heading "2. 规则确认 · 聊天记录整理" [level=3] [ref=e356]
+              - list [ref=e357]:
+                - listitem [ref=e358]: 高保真好了，侧边栏我加了「纪要」入口，整理结果可以统一查看和导出。
+                - listitem [ref=e359]: 演示账号我准备了 5 个，密码统一 123456，登录页可以一键体验。
+                - listitem [ref=e360]: 头像先自动生成吧？上传可以放到下一版。整理范围我倾向让用户自己选。
+              - heading "3. 收尾与待定事项" [level=3] [ref=e361]
+              - list [ref=e362]:
+                - listitem [ref=e363]: 提醒一下，演示时记得先展示群聊里 @AI助手 整理记录，再展示纪要导出。
+                - listitem [ref=e364]: 在线大模型接口默认接哪家还没定，大家有建议吗？
+              - heading "已确定事项" [level=2] [ref=e365]
+              - list [ref=e366]:
+                - listitem [ref=e367]: 后端我建议用 Node.js + SQLite，实时消息先用 SSE，原型阶段够用也稳定。
+                - listitem [ref=e368]: 那就先做私聊、群聊、AI 助手和聊天记录整理，其他功能先不进这版。
+                - listitem [ref=e369]: 同意头像下版再做。整理范围做成可选：最近 50 条、最近 7 天、全部。
+                - listitem [ref=e370]: 那这两个问题就这么定：群头像自动生成，整理范围用户可选。
+              - heading "待办事项" [level=2] [ref=e371]
+              - list [ref=e372]:
+                - listitem [ref=e373]:
+                  - generic [ref=e374]:
+                    - strong [ref=e375]: 设计稿我今天下班前出第一版，主色还是微信绿，布局按桌面端三栏来。
+                    - text: （负责人：苏小满；截止：今天下班前）
+                - listitem [ref=e376]:
+                  - generic [ref=e377]:
+                    - strong [ref=e378]: 我这边准备演示脚本和种子数据，最好有 2 个群聊、3 个私聊，看起来不空。
+                    - text: （负责人：周予安；截止：未注明）
+                - listitem [ref=e379]:
+                  - generic [ref=e380]:
+                    - strong [ref=e381]: 我今晚先把消息收发和会话列表搭起来。
+                    - text: （负责人：陈一鸣；截止：今晚）
+                - listitem [ref=e382]:
+                  - generic [ref=e383]:
+                    - strong [ref=e384]: 我周四 18:00 前把可演示版本发到群里。
+                    - text: （负责人：陈一鸣；截止：周四 18:00 前）
+                - listitem [ref=e385]:
+                  - generic [ref=e386]:
+                    - strong [ref=e387]: 我负责周五上午的演示环境和讲解，周四下午彩排一次。
+                    - text: （负责人：周予安；截止：周五上午）
+                - listitem [ref=e388]:
+                  - generic [ref=e389]:
+                    - strong [ref=e390]: 演示时记得先展示群聊里 @AI助手 整理记录，再展示纪要导出。
+                    - text: （负责人：周予安；截止：未注明）
+                - listitem [ref=e391]:
+                  - generic [ref=e392]:
+                    - strong [ref=e393]: 我先把本地模式跑通，在线大模型接口后面再定。
+                    - text: （负责人：陈一鸣；截止：未注明）
+              - heading "待确认问题" [level=2] [ref=e394]
+              - list [ref=e395]:
+                - listitem [ref=e396]: 在线大模型接口默认接哪家还没定，大家有建议吗？
+              - separator [ref=e397]
+              - paragraph [ref=e398]:
+                - emphasis [ref=e399]: 由微聊 AI 助手自动整理，内容仅依据所选范围内的聊天记录。
+              - paragraph [ref=e400]: ✅ 已保存到「AI 纪要」（本地模式整理，共 21 条消息），可以随时回看或导出。
+            - button "复制" [ref=e402] [cursor=pointer]
+      - generic [ref=e219]:
+        - generic "快捷指令" [ref=e220]:
+          - button "整理「产品研发小组」的聊天记录" [active] [ref=e221] [cursor=pointer]
+          - button "你能做什么？" [ref=e225] [cursor=pointer]
+          - button "帮我算一下 (128 + 72) ÷ 4" [ref=e229] [cursor=pointer]
+        - generic [ref=e233]:
+          - generic [ref=e234]:
+            - button "插入表情" [ref=e235] [cursor=pointer]
+            - generic [ref=e238]: Enter 发送 · Shift+Enter 换行 · 也可以直接让我整理聊天记录
+          - generic [ref=e239]:
+            - textbox "输入消息" [ref=e240]:
+              - /placeholder: 和小微聊聊，或让我整理聊天记录…
+            - button "发送" [disabled] [ref=e241]

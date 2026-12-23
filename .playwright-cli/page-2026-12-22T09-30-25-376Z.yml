@@ -1,0 +1,163 @@
+- generic [ref=f1e1]:
+  - generic [ref=f1e88]:
+    - navigation "主导航" [ref=f1e89]:
+      - generic [ref=f1e408]:
+        - button "消息" [ref=f1e409] [cursor=pointer]
+        - button "通讯录" [ref=f1e413] [cursor=pointer]
+        - button "纪要 2" [ref=f1e417] [cursor=pointer]:
+          - generic [ref=f1e420]: 纪要
+          - generic [ref=f1e421]: "2"
+      - button "林" [ref=f1e423] [cursor=pointer]:
+        - generic "林知夏" [ref=f1e424]: 林
+    - main [ref=f1e195]:
+      - generic [ref=f1e425]:
+        - generic [ref=f1e427]:
+          - heading "AI 纪要" [level=2] [ref=f1e428]
+          - paragraph [ref=f1e429]: 由小微整理的聊天记录，随时回看、导出或继续追问。
+        - generic [ref=f1e430]:
+          - generic [ref=f1e431]: 共 2 份纪要 · 按生成时间倒序
+          - generic [ref=f1e434]:
+            - button "林 陈 苏 周 产品研发小组 最近 50 条 · 21 条 · 今天 17:21 产品研发小组 · 聊天纪要 本次「产品研发小组」的聊天发生在 12月20日 至 12月22日，共有 4 位成员参与、21 条消息。讨论主要围绕「技术方案 · 原型范围」、「规则确认 · 聊天记录整理」、「收尾与待定事项」展开，共整理出 4 项结论、7 项待办、1 个待确认问题。 结论 4 待办 7 待确认 1 本地模式整理 查看纪要" [active] [ref=f1e435] [cursor=pointer]:
+              - generic [ref=f1e436]:
+                - generic "产品研发小组" [ref=f1e437]:
+                  - generic [ref=f1e438]: 林
+                  - generic [ref=f1e439]: 陈
+                  - generic [ref=f1e440]: 苏
+                  - generic [ref=f1e441]: 周
+                - generic [ref=f1e442]:
+                  - strong [ref=f1e443]: 产品研发小组
+                  - generic [ref=f1e444]: 最近 50 条 · 21 条 · 今天 17:21
+              - heading "产品研发小组 · 聊天纪要" [level=3] [ref=f1e445]
+              - paragraph [ref=f1e446]: 本次「产品研发小组」的聊天发生在 12月20日 至 12月22日，共有 4 位成员参与、21 条消息。讨论主要围绕「技术方案 · 原型范围」、「规则确认 · 聊天记录整理」、「收尾与待定事项」展开，共整理出 4 项结论、7 项待办、1 个待确认问题。
+              - generic [ref=f1e447]:
+                - generic [ref=f1e448]: 结论 4
+                - generic [ref=f1e451]: 待办 7
+                - generic [ref=f1e454]: 待确认 1
+              - generic [ref=f1e457]:
+                - generic [ref=f1e458]: 本地模式整理
+                - generic [ref=f1e461]: 查看纪要
+            - button "林 陈 苏 周 产品研发小组 最近 50 条 · 21 条 · 今天 17:20 产品研发小组 · 聊天纪要 本次「产品研发小组」的聊天发生在 12月20日 至 12月22日，共有 4 位成员参与、21 条消息。讨论主要围绕「技术方案 · 原型范围」、「规则确认 · 聊天记录整理」、「收尾与待定事项」展开，共整理出 4 项结论、7 项待办、1 个待确认问题。 结论 4 待办 7 待确认 1 本地模式整理 查看纪要" [ref=f1e464] [cursor=pointer]:
+              - generic [ref=f1e465]:
+                - generic "产品研发小组" [ref=f1e466]:
+                  - generic [ref=f1e467]: 林
+                  - generic [ref=f1e468]: 陈
+                  - generic [ref=f1e469]: 苏
+                  - generic [ref=f1e470]: 周
+                - generic [ref=f1e471]:
+                  - strong [ref=f1e472]: 产品研发小组
+                  - generic [ref=f1e473]: 最近 50 条 · 21 条 · 今天 17:20
+              - heading "产品研发小组 · 聊天纪要" [level=3] [ref=f1e474]
+              - paragraph [ref=f1e475]: 本次「产品研发小组」的聊天发生在 12月20日 至 12月22日，共有 4 位成员参与、21 条消息。讨论主要围绕「技术方案 · 原型范围」、「规则确认 · 聊天记录整理」、「收尾与待定事项」展开，共整理出 4 项结论、7 项待办、1 个待确认问题。
+              - generic [ref=f1e476]:
+                - generic [ref=f1e477]: 结论 4
+                - generic [ref=f1e480]: 待办 7
+                - generic [ref=f1e483]: 待确认 1
+              - generic [ref=f1e486]:
+                - generic [ref=f1e487]: 本地模式整理
+                - generic [ref=f1e490]: 查看纪要
+  - dialog [ref=f1e494]:
+    - generic [ref=f1e495]:
+      - generic [ref=f1e496]:
+        - heading "AI 纪要" [level=3] [ref=f1e497]
+        - paragraph [ref=f1e498]: 已自动保存，可导出 Markdown 或继续整理其他范围。
+      - button "关闭" [ref=f1e499] [cursor=pointer]
+    - generic [ref=f1e503]:
+      - generic [ref=f1e504]:
+        - generic [ref=f1e505]: 产品研发小组
+        - generic [ref=f1e508]: 本地模式整理
+        - generic [ref=f1e511]: 最近 50 条 · 21 条
+        - generic [ref=f1e514]: 2026-12-22 17:21 生成
+      - heading "产品研发小组 · 聊天纪要" [level=2] [ref=f1e515]
+      - generic [ref=f1e516]: 本次「产品研发小组」的聊天发生在 12月20日 至 12月22日，共有 4 位成员参与、21 条消息。讨论主要围绕「技术方案 · 原型范围」、「规则确认 · 聊天记录整理」、「收尾与待定事项」展开，共整理出 4 项结论、7 项待办、1 个待确认问题。
+      - generic [ref=f1e517]:
+        - generic [ref=f1e518]: 参与人：林知夏、陈一鸣、苏小满、周予安
+        - generic [ref=f1e519]: 讨论时间：12月20日 ~ 12月22日
+      - generic [ref=f1e520]:
+        - generic [ref=f1e521]:
+          - heading "核心议题" [level=4] [ref=f1e525]
+          - generic [ref=f1e526]: "3"
+        - generic [ref=f1e527]:
+          - heading "1 技术方案 · 原型范围" [level=5] [ref=f1e528]:
+            - generic [ref=f1e529]: "1"
+            - text: 技术方案 · 原型范围
+          - list [ref=f1e530]:
+            - listitem [ref=f1e531]: 大家好，今天把「微聊 1.0」的原型范围对齐一下。目标这周五前能演示私聊、群聊和 AI 助手。
+            - listitem [ref=f1e532]: 后端我建议用 Node.js + SQLite，实时消息先用 SSE，原型阶段够用也稳定。
+            - listitem [ref=f1e533]: 我这边准备演示脚本和种子数据，最好有 2 个群聊、3 个私聊，看起来不空。
+        - generic [ref=f1e534]:
+          - heading "2 规则确认 · 聊天记录整理" [level=5] [ref=f1e535]:
+            - generic [ref=f1e536]: "2"
+            - text: 规则确认 · 聊天记录整理
+          - list [ref=f1e537]:
+            - listitem [ref=f1e538]: 高保真好了，侧边栏我加了「纪要」入口，整理结果可以统一查看和导出。
+            - listitem [ref=f1e539]: 演示账号我准备了 5 个，密码统一 123456，登录页可以一键体验。
+            - listitem [ref=f1e540]: 头像先自动生成吧？上传可以放到下一版。整理范围我倾向让用户自己选。
+        - generic [ref=f1e541]:
+          - heading "3 收尾与待定事项" [level=5] [ref=f1e542]:
+            - generic [ref=f1e543]: "3"
+            - text: 收尾与待定事项
+          - list [ref=f1e544]:
+            - listitem [ref=f1e545]: 提醒一下，演示时记得先展示群聊里 @AI助手 整理记录，再展示纪要导出。
+            - listitem [ref=f1e546]: 在线大模型接口默认接哪家还没定，大家有建议吗？
+      - generic [ref=f1e547]:
+        - generic [ref=f1e548]:
+          - heading "已确定事项" [level=4] [ref=f1e552]
+          - generic [ref=f1e553]: "4"
+        - generic [ref=f1e554]:
+          - generic [ref=f1e555]: 后端我建议用 Node.js + SQLite，实时消息先用 SSE，原型阶段够用也稳定。
+          - generic [ref=f1e559]: 那就先做私聊、群聊、AI 助手和聊天记录整理，其他功能先不进这版。
+          - generic [ref=f1e563]: 同意头像下版再做。整理范围做成可选：最近 50 条、最近 7 天、全部。
+          - generic [ref=f1e567]: 那这两个问题就这么定：群头像自动生成，整理范围用户可选。
+      - generic [ref=f1e571]:
+        - generic [ref=f1e572]:
+          - heading "待办事项" [level=4] [ref=f1e576]
+          - generic [ref=f1e577]: "7"
+        - generic [ref=f1e578]:
+          - generic [ref=f1e581]:
+            - generic [ref=f1e582]: 设计稿我今天下班前出第一版，主色还是微信绿，布局按桌面端三栏来。
+            - generic [ref=f1e583]:
+              - generic [ref=f1e584]: 负责人：苏小满
+              - generic [ref=f1e587]: 截止：今天下班前
+          - generic [ref=f1e592]:
+            - generic [ref=f1e593]: 我这边准备演示脚本和种子数据，最好有 2 个群聊、3 个私聊，看起来不空。
+            - generic [ref=f1e594]:
+              - generic [ref=f1e595]: 负责人：周予安
+              - generic [ref=f1e598]: 截止：未注明
+          - generic [ref=f1e603]:
+            - generic [ref=f1e604]: 我今晚先把消息收发和会话列表搭起来。
+            - generic [ref=f1e605]:
+              - generic [ref=f1e606]: 负责人：陈一鸣
+              - generic [ref=f1e609]: 截止：今晚
+          - generic [ref=f1e614]:
+            - generic [ref=f1e615]: 我周四 18:00 前把可演示版本发到群里。
+            - generic [ref=f1e616]:
+              - generic [ref=f1e617]: 负责人：陈一鸣
+              - generic [ref=f1e620]: 截止：周四 18:00 前
+          - generic [ref=f1e625]:
+            - generic [ref=f1e626]: 我负责周五上午的演示环境和讲解，周四下午彩排一次。
+            - generic [ref=f1e627]:
+              - generic [ref=f1e628]: 负责人：周予安
+              - generic [ref=f1e631]: 截止：周五上午
+          - generic [ref=f1e636]:
+            - generic [ref=f1e637]: 演示时记得先展示群聊里 @AI助手 整理记录，再展示纪要导出。
+            - generic [ref=f1e638]:
+              - generic [ref=f1e639]: 负责人：周予安
+              - generic [ref=f1e642]: 截止：未注明
+          - generic [ref=f1e647]:
+            - generic [ref=f1e648]: 我先把本地模式跑通，在线大模型接口后面再定。
+            - generic [ref=f1e649]:
+              - generic [ref=f1e650]: 负责人：陈一鸣
+              - generic [ref=f1e653]: 截止：未注明
+      - generic [ref=f1e656]:
+        - generic [ref=f1e657]:
+          - heading "待确认问题" [level=4] [ref=f1e661]
+          - generic [ref=f1e662]: "1"
+        - generic [ref=f1e663]: 在线大模型接口默认接哪家还没定，大家有建议吗？
+    - generic [ref=f1e668]:
+      - generic [ref=f1e669]:
+        - button "重新整理" [ref=f1e670] [cursor=pointer]
+        - button "删除" [ref=f1e673] [cursor=pointer]
+      - generic [ref=f1e676]:
+        - link "导出 Markdown" [ref=f1e677] [cursor=pointer]:
+          - /url: /api/summaries/2/export
+        - button "完成" [ref=f1e680] [cursor=pointer]

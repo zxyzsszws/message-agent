@@ -1,0 +1,91 @@
+- generic [ref=e182]:
+  - navigation "主导航" [ref=e183]:
+    - button "微聊首页" [ref=e285] [cursor=pointer]
+    - generic [ref=e288]:
+      - button "消息" [ref=e289] [cursor=pointer]
+      - button "通讯录" [ref=e293] [cursor=pointer]
+      - button "纪要" [ref=e297] [cursor=pointer]
+    - button "小" [ref=e302] [cursor=pointer]:
+      - generic "小新" [ref=e303]: 小
+  - complementary "会话列表" [ref=e203]:
+    - generic [ref=e204]:
+      - searchbox "搜索会话" [ref=e206]
+      - button "发起群聊" [ref=e207] [cursor=pointer]
+    - button "AI 助手 17:34 嗨，我是小微 👋 我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」" [ref=e304] [cursor=pointer]:
+      - generic "AI 助手" [ref=e305]
+      - generic [ref=e308]:
+        - generic [ref=e309]:
+          - generic [ref=e310]: AI 助手
+          - generic [ref=e314]: 17:34
+        - generic [ref=e315]: 嗨，我是小微 👋 我是你的聊天助理：可以陪你聊天、回答简单问题，也能把群聊或私聊记录整理成结构化纪要。 试试对我说：「整理产品研发小组的聊天记录」，或者直接问我「你能做什么？」
+    - generic [ref=e224]: 本地模式 · 数据保存在本机 SQLite
+  - main [ref=e227]:
+    - generic [ref=e317]:
+      - generic [ref=e318]:
+        - generic [ref=e319]:
+          - heading "通讯录" [level=2] [ref=e320]
+          - paragraph [ref=e321]: 找到同事，开始一段私聊；或者拉上 AI 助手一起群聊。
+        - button "发起群聊" [ref=e322] [cursor=pointer]
+      - generic [ref=e325]:
+        - generic [ref=e326]: AI 助手
+        - generic [ref=e327]:
+          - generic "AI 助手" [ref=e328]
+          - generic [ref=e331]:
+            - heading [level=3] [ref=e332]:
+              - text: AI 助手 小微
+              - generic [ref=e333]: 本地模式
+            - paragraph [ref=e336]: 你的聊天助理 · 能聊天，也能整理纪要。试试让它「整理产品研发小组的聊天记录」，或直接聊两句。
+          - button "发消息" [ref=e337] [cursor=pointer]
+        - generic [ref=e340]:
+          - text: 同事与好友
+          - generic [ref=e341]: 6 位 · 1 人在线
+        - generic [ref=e342]:
+          - generic [ref=e343]:
+            - generic [ref=e344]:
+              - generic "林知夏" [ref=e345]: 林
+              - generic "离线" [ref=e346]
+            - generic [ref=e347]:
+              - strong [ref=e348]: 林知夏
+              - generic [ref=e349]: "@linzhixia · 产品经理 · 负责原型范围与排期"
+            - button "发消息" [ref=e350] [cursor=pointer]
+          - generic [ref=e353]:
+            - generic [ref=e354]:
+              - generic "陈一鸣" [ref=e355]: 陈
+              - generic "离线" [ref=e356]
+            - generic [ref=e357]:
+              - strong [ref=e358]: 陈一鸣
+              - generic [ref=e359]: "@chenyiming · 全栈开发 · 负责消息与后端"
+            - button "发消息" [ref=e360] [cursor=pointer]
+          - generic [ref=e363]:
+            - generic [ref=e364]:
+              - generic "苏小满" [ref=e365]: 苏
+              - generic "离线" [ref=e366]
+            - generic [ref=e367]:
+              - strong [ref=e368]: 苏小满
+              - generic [ref=e369]: "@suxiaoman · 视觉设计 · 负责界面与纪要"
+            - button "发消息" [ref=e370] [cursor=pointer]
+          - generic [ref=e373]:
+            - generic [ref=e374]:
+              - generic "周予安" [ref=e375]: 周
+              - generic "离线" [ref=e376]
+            - generic [ref=e377]:
+              - strong [ref=e378]: 周予安
+              - generic [ref=e379]: "@zhouyuan · 运营策划 · 负责演示与脚本"
+            - button "发消息" [ref=e380] [cursor=pointer]
+          - generic [ref=e383]:
+            - generic [ref=e384]:
+              - generic "王可欣" [ref=e385]: 王
+              - generic "离线" [ref=e386]
+            - generic [ref=e387]:
+              - strong [ref=e388]: 王可欣
+              - generic [ref=e389]: "@wangkexin · 体验官 · 新加入的聊天达人"
+            - button "发消息" [ref=e390] [cursor=pointer]
+          - generic [ref=e393]:
+            - generic [ref=e394]:
+              - generic "小新" [ref=e395]: 小
+              - generic "在线" [ref=e396]
+            - generic [ref=e397]:
+              - strong [ref=e398]:
+                - text: 小新
+                - generic [ref=e399]: （我）
+              - generic [ref=e400]: "@xiaoxin · 微聊成员"
